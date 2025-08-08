@@ -1,0 +1,1235 @@
+<html>
+<head>
+<title>TestNG:  Run3</title>
+<link href="../testng.css" rel="stylesheet" type="text/css" />
+<link href="../my-testng.css" rel="stylesheet" type="text/css" />
+
+<style type="text/css">
+.log { display: none;} 
+.stack-trace { display: none;} 
+</style>
+<script type="text/javascript">
+<!--
+function flip(e) {
+  current = e.style.display;
+  if (current == 'block') {
+    e.style.display = 'none';
+    return 0;
+  }
+  else {
+    e.style.display = 'block';
+    return 1;
+  }
+}
+
+function toggleBox(szDivId, elem, msg1, msg2)
+{
+  var res = -1;  if (document.getElementById) {
+    res = flip(document.getElementById(szDivId));
+  }
+  else if (document.all) {
+    // this is the way old msie versions work
+    res = flip(document.all[szDivId]);
+  }
+  if(elem) {
+    if(res == 0) elem.innerHTML = msg1; else elem.innerHTML = msg2;
+  }
+
+}
+
+function toggleAllBoxes() {
+  if (document.getElementsByTagName) {
+    d = document.getElementsByTagName('div');
+    for (i = 0; i < d.length; i++) {
+      if (d[i].className == 'log') {
+        flip(d[i]);
+      }
+    }
+  }
+}
+
+// -->
+</script>
+
+</head>
+<body>
+<h2 align='center'>Run3</h2><table border='1' align="center">
+<tr>
+<td>Tests passed/Failed/Skipped:</td><td>127/0/5</td>
+</tr><tr>
+<td>Started on:</td><td>Fri Jul 11 12:55:54 IST 2025</td>
+</tr>
+<tr><td>Total time:</td><td>7847 seconds (7847953 ms)</td>
+</tr><tr>
+<td>Included groups:</td><td></td>
+</tr><tr>
+<td>Excluded groups:</td><td></td>
+</tr>
+</table><p/>
+<small><i>(Hover the method name to see the test class name)</i></small><p/>
+<table width='100%' border='1' class='invocation-passed'>
+<tr><td colspan='4' align='center'><b>PASSED TESTS</b></td></tr>
+<tr><td><b>Test method</b></td>
+<td><b>Attribute(s)</b></td>
+<td width="30%"><b>Exception</b></td>
+<td width="10%"><b>Time (seconds)</b></td>
+<td><b>Instance</b></td>
+</tr>
+<tr>
+<td title='testCases.ChatBot.questionsValidation()'><b>questionsValidation</b><br>Test class: testCases.ChatBot<br>Parameters: How many patients aged 0–17 have been prescribed Ultomiris?, 12, Pass, COUNT(DISTINCT "PAT_ID"), "PATIENT_MARKET_INSIGHTS"."DP_PATIENT", PAT_AGE_NUM, 17, EVNT_SUB_CLSS_NM, ULTOMIRIS, TM_BCKT_TYP, QUARTERLY, Patient Age Based Insights</td>
+<td></td>
+<td>65</td>
+<td>testCases.ChatBot@4961f6af</td></tr>
+<tr>
+<td title='testCases.ChatBot.questionsValidation()'><b>questionsValidation</b><br>Test class: testCases.ChatBot<br>Parameters: Compare restart rates between Ultomiris and Soliris., 127, Pass, EVNT_SUB_CLSS_NM,"PATIENT_MARKET_INSIGHTS"."DP_PATIENT",PAT_ID,RESTRT_IND_FLAG,TM_BCKT_TYP,QUARTERLY, Product Level Treatment </td>
+<td></td>
+<td>53</td>
+<td>testCases.ChatBot@4961f6af</td></tr>
+<tr>
+<td title='testCases.ChatBot.questionsValidation()'><b>questionsValidation</b><br>Test class: testCases.ChatBot<br>Parameters: How many new HCPs prescribed Ultomiris without any prior Soliris experience in the last 12 months?, 103, Pass, "PMY_PHYN_ALEXION_ID", 
+PHYN_NM",         SUM(h."NAIVE_NEW_STRT_ON_TRGT_DRUG_PAT_CNT") ,      "CUSTOMER_MARKET_INSIGHTS"."DP_HCP",
+"EVNT_SUB_CLSS_NM",'ULTOMIRIS',
+"TM_BCKT_TYP",'MONTHLY',
+"TM_BCKT_ID",
+-11,
+."NAIVE_NEW_STRT_ON_TRGT_DRUG_PAT_CNT" > 0,
+NOT EXISTS,
+ "CUSTOMER_MARKET_INSIGHTS"."DP_HCP",
+"PMY_PHYN_ALEXION_ID", "PMY_PHYN_ALEXION_ID",
+"EVNT_SUB_CLSS_NM",'SOLIRIS'
+
+, HCP Prescribing Behaviour</td>
+<td></td>
+<td>95</td>
+<td>testCases.ChatBot@4961f6af</td></tr>
+<tr>
+<td title='testCases.ChatBot.questionsValidation()'><b>questionsValidation</b><br>Test class: testCases.ChatBot<br>Parameters: List age group distribution by indication., 52, Pass, INDC_NM, PAT_AGE_NUM, PAT_ID, "PATIENT_MARKET_INSIGHTS"."DP_PATIENT", WHERE, "TM_BCKT_TYP", 'QUARTERLY', GROUP BY, Patient Demographics</td>
+<td></td>
+<td>58</td>
+<td>testCases.ChatBot@4961f6af</td></tr>
+<tr>
+<td title='testCases.ChatBot.questionsValidation()'><b>questionsValidation</b><br>Test class: testCases.ChatBot<br>Parameters: What is the trend of naive new patients by drug class?, 74, Pass, EVNT_CLSS_NM,"CUSTOMER_MARKET_INSIGHTS"."DP_HCP",NAIVE_NEW_STRT_ON_DCLS_PAT_CNT,TM_BCKT_TYP,QUARTERLY,TERR_ID,REGEXP_LIKE, Drug Class Level Insights</td>
+<td></td>
+<td>56</td>
+<td>testCases.ChatBot@4961f6af</td></tr>
+<tr>
+<td title='testCases.ChatBot.questionsValidation()'><b>questionsValidation</b><br>Test class: testCases.ChatBot<br>Parameters: How many active HCPs are in each region?, 61, Pass, "RGN_RPT_NM",
+(DISTINCT "PMY_PHYN_ALEXION_ID") ,
+"CUSTOMER_MARKET_INSIGHTS"."DP_HCP"
+ "TM_BCKT_TYP" , 'QUARTERLY' 
+GROUP BY 
+ORDER BY 
+, Regional and Territory Insights</td>
+<td></td>
+<td>60</td>
+<td>testCases.ChatBot@4961f6af</td></tr>
+<tr>
+<td title='testCases.ChatBot.questionsValidation()'><b>questionsValidation</b><br>Test class: testCases.ChatBot<br>Parameters: What percentage of GMG patients began treatment within 1 month of diagnosis?, 32, Pass, PAT_ID, INDC_NM, GMG, TM_BCKT_TYP, QUARTERLY, TM_FROM_DGN_TO_FRST_TRMT, 30, Diagnosis to Therapy Timelines</td>
+<td></td>
+<td>56</td>
+<td>testCases.ChatBot@4961f6af</td></tr>
+<tr>
+<td title='testCases.ChatBot.questionsValidation()'><b>questionsValidation</b><br>Test class: testCases.ChatBot<br>Parameters: What is the active patient count for Ultomiris?, 8, Pass, (DISTINCT "PAT_ID"),
+    "EVNT_SUB_CLSS_NM",    "PATIENT_MARKET_INSIGHTS"."DP_PATIENT"  ,
+"ACTV_STAT_IND_FLAG", 1 , 
+"EVNT_SUB_CLSS_NM" , 'ULTOMIRIS' , 
+"TM_BCKT_TYP",  'QUARTERLY' , 
+"TM_BCKT_ID", -1,
+GROUP BY  
+  , Active Patients</td>
+<td></td>
+<td>52</td>
+<td>testCases.ChatBot@4961f6af</td></tr>
+<tr>
+<td title='testCases.ChatBot.questionsValidation()'><b>questionsValidation</b><br>Test class: testCases.ChatBot<br>Parameters: How many patients had therapy restarts in 2023 by quarter?, 109, Pass, (DISTINCT "PAT_ID") ,
+    "TM_BCKT_ID" ,
+    "PATIENT_MARKET_INSIGHTS"."DP_PATIENT",
+"RESTRT_IND_FLAG" , 1,
+"TM_BCKT_TYP",'QUARTERLY',
+ "TM_BCKT_ID", '2023%',
+GROUP BY ,
+ORDER BY 
+, Switch and Restart Patients</td>
+<td></td>
+<td>57</td>
+<td>testCases.ChatBot@4961f6af</td></tr>
+<tr>
+<td title='testCases.ChatBot.questionsValidation()'><b>questionsValidation</b><br>Test class: testCases.ChatBot<br>Parameters: Which new HCP prescriber had the highest number of scripts in their first quarter?, 102, Pass, "PHYN_NM",
+"TERR_NM",      SUM(h."NAIVE_NEW_STRT_ON_TRGT_DRUG_PAT_CNT"),
+"CUSTOMER_MARKET_INSIGHTS"."DP_HCP", "TM_BCKT_TYP" , 'QUARTERLY',
+GROUP BY,
+ORDER BY,
+LIMIT 1, HCP Prescribing Behaviour</td>
+<td></td>
+<td>69</td>
+<td>testCases.ChatBot@4961f6af</td></tr>
+<tr>
+<td title='testCases.ChatBot.questionsValidation()'><b>questionsValidation</b><br>Test class: testCases.ChatBot<br>Parameters: How many new Ultomiris initiations in the last 6 months?, 64, Pass, (DISTINCT "PAT_ID"),
+    "EVNT_SUB_CLSS_NM",    "PATIENT_MARKET_INSIGHTS"."DP_PATIENT" , 
+"NAIVE_NEW_PAT_STRT_ON_DRUG_IND_FLAG" , 1  ,
+EVNT_SUB_CLSS_NM" , 'ULTOMIRIS'  ,
+"TM_BCKT_TYP", 'MONTHLY'  ,
+"TM_BCKT_ID" , -5, 
+GROUP BY  
+, Patient Initiations and Naive S</td>
+<td></td>
+<td>70</td>
+<td>testCases.ChatBot@4961f6af</td></tr>
+<tr>
+<td title='testCases.ChatBot.calidateChatBot()'><b>calidateChatBot</b><br>Test class: testCases.ChatBot</td>
+<td></td>
+<td>5</td>
+<td>testCases.ChatBot@4961f6af</td></tr>
+<tr>
+<td title='testCases.ChatBot.questionsValidation()'><b>questionsValidation</b><br>Test class: testCases.ChatBot<br>Parameters: How many patients aged 50–59 restarted therapy in Q2 2024?, 16, Pass, COUNT(DISTINCT "PAT_ID"), "PATIENT_MARKET_INSIGHTS"."DP_PATIENT", , TM_BCKT_TYP, QUARTERLY, TM_BCKT_ID, PAT_AGE_NUM, 50, 59, RESTRT_IND_FLAG, Patient Age Based Insights</td>
+<td></td>
+<td>55</td>
+<td>testCases.ChatBot@4961f6af</td></tr>
+<tr>
+<td title='testCases.ChatBot.questionsValidation()'><b>questionsValidation</b><br>Test class: testCases.ChatBot<br>Parameters: Which HCPs are starting new (treatment-naïve) patients on Ultomiris in Q4 2024?, 94, Pass, "PHYN_NM",  SUM("NAIVE_NEW_STRT_ON_TRGT_DRUG_PAT_CNT"),
+"CUSTOMER_MARKET_INSIGHTS"."DP_HCP"
+"EVNT_SUB_CLSS_NM" , 'ULTOMIRIS'
+"TM_BCKT_TYP" , 'QUARTERLY'
+"TM_BCKT_ID" , '20241001'
+GROUP BY,
+ORDER BY,
+DESC, HCP Prescribing Behaviour</td>
+<td></td>
+<td>59</td>
+<td>testCases.ChatBot@4961f6af</td></tr>
+<tr>
+<td title='testCases.ChatBot.questionsValidation()'><b>questionsValidation</b><br>Test class: testCases.ChatBot<br>Parameters: How many active patients are there by product in the last 12 months?, 2, Pass, "EVNT_SUB_CLSS_NM", 
+COUNT(DISTINCT "PAT_ID"),
+"PATIENT_MARKET_INSIGHTS"."DP_PATIENT",
+ "ACTV_STAT_IND_FLAG", 1,
+ "TM_BCKT_TYP", 'MONTHLY',
+ "TM_BCKT_ID" , -1,
+GROUP BY ,
+ORDER BY 
+, Active Patients</td>
+<td></td>
+<td>60</td>
+<td>testCases.ChatBot@4961f6af</td></tr>
+<tr>
+<td title='testCases.ChatBot.questionsValidation()'><b>questionsValidation</b><br>Test class: testCases.ChatBot<br>Parameters: Which specialties are dominant among new HCP initiators in Q4 2024?, 104, Pass, "PHYN_ALEXION_SPCL" , 
+COUNT(DISTINCT "PMY_PHYN_ALEXION_ID"),
+"CUSTOMER_MARKET_INSIGHTS"."DP_HCP",
+"TM_BCKT_TYP"  'QUARTERLY',
+"TM_BCKT_ID" '20241001', "NAIVE_NEW_STRT_ON_TRGT_DRUG_PAT_CNT" > 0,
+GROUP BY,
+ORDER BY 
+, HCP Prescribing Behaviour</td>
+<td></td>
+<td>73</td>
+<td>testCases.ChatBot@4961f6af</td></tr>
+<tr>
+<td title='testCases.ChatBot.questionsValidation()'><b>questionsValidation</b><br>Test class: testCases.ChatBot<br>Parameters: Which territory has the most new HCP adopters?, 60, Pass, "TERR_NM" , 
+DISTINCT "PMY_PHYN_ALEXION_ID",
+"CUSTOMER_MARKET_INSIGHTS"."DP_HCP"
+"TM_BCKT_TYP" , 'QUARTERLY',
+GROUP BY 
+ORDER BY 
+
+, Regional and Territory Insights</td>
+<td></td>
+<td>56</td>
+<td>testCases.ChatBot@4961f6af</td></tr>
+<tr>
+<td title='testCases.ChatBot.questionsValidation()'><b>questionsValidation</b><br>Test class: testCases.ChatBot<br>Parameters: Which Physician specialties are increasing in Ultomiris prescriptions?, 119, Pass, SELECT 
+    "PHYN_ALEXION_SPCL", 
+    SUM("NAIVE_NEW_STRT_ON_TRGT_DRUG_PAT_CNT"),
+    "CUSTOMER_MARKET_INSIGHTS"."DP_HCP" ,
+    "EVNT_SUB_CLSS_NM" , 'ULTOMIRIS'
+    AND "TM_BCKT_TYP" , 'QUARTERLY' 
+    AND REGEXP_LIKE("TERR_ID", '.*(US0Z|US1N).*') 
+GROUP BY 
+    "PHYN_ALEXION_SPCL" , Speciality Based Prescribing </td>
+<td></td>
+<td>65</td>
+<td>testCases.ChatBot@4961f6af</td></tr>
+<tr>
+<td title='testCases.ChatBot.questionsValidation()'><b>questionsValidation</b><br>Test class: testCases.ChatBot<br>Parameters: How long do NMOSD patients typically wait between diagnosis and first therapy?, 31, Pass, TM_FROM_DGN_TO_FRST_TRMT, WHERE, INDC_NM, NMOSD, TM_BCKT_TYP, QUARTERLY, Diagnosis to Therapy Timelines</td>
+<td></td>
+<td>49</td>
+<td>testCases.ChatBot@4961f6af</td></tr>
+<tr>
+<td title='testCases.ChatBot.questionsValidation()'><b>questionsValidation</b><br>Test class: testCases.ChatBot<br>Parameters: What is the median time to therapy start for newly diagnosed GMG patients?, 34, Pass, MEDIAN, TM_FROM_DGN_TO_FRST_TRMT, NEWLY_DIAGNOSED_IND_FLAG, INDC_NM, GMG, TM_BCKT_TYP, QUARTERLY, Diagnosis to Therapy Timelines</td>
+<td></td>
+<td>51</td>
+<td>testCases.ChatBot@4961f6af</td></tr>
+<tr>
+<td title='testCases.ChatBot.questionsValidation()'><b>questionsValidation</b><br>Test class: testCases.ChatBot<br>Parameters: Which regions have lowest patient compliance?, 41, Pass, , Patient Compliance</td>
+<td></td>
+<td>66</td>
+<td>testCases.ChatBot@4961f6af</td></tr>
+<tr>
+<td title='testCases.ChatBot.questionsValidation()'><b>questionsValidation</b><br>Test class: testCases.ChatBot<br>Parameters: Give me the number of active patients aged 45 and above for NMOSD., 11, Pass, COUNT(DISTINCT "PAT_ID"), "PATIENT_MARKET_INSIGHTS"."DP_PATIENT", ACTV_STAT_IND_FLAG, PAT_AGE_NUM, 45, INDC_NM, NMOSD, TM_BCKT_TYP, QUARTERLY, TM_BCKT_ID, Patient Age Based Insights</td>
+<td></td>
+<td>54</td>
+<td>testCases.ChatBot@4961f6af</td></tr>
+<tr>
+<td title='testCases.ChatBot.questionsValidation()'><b>questionsValidation</b><br>Test class: testCases.ChatBot<br>Parameters: What are the top 3 HCP specialties by Ultomiris usage?, 117, Pass, SELECT ,
+    "PHYN_ALEXION_SPCL",
+    SUM("ACTV_TRT_PAT_CNT"),
+    "CUSTOMER_MARKET_INSIGHTS"."DP_HCP"
+,
+    "EVNT_SUB_CLSS_NM" , 'ULTOMIRIS',
+    AND "TM_BCKT_TYP" , 'QUARTERLY',
+    AND REGEXP_LIKE("TERR_ID", '.*(US0Z|US1N).*'),
+GROUP BY 
+    "PHYN_ALEXION_SPCL"
+,LIMIT 3;, Speciality Based Prescribing </td>
+<td></td>
+<td>57</td>
+<td>testCases.ChatBot@4961f6af</td></tr>
+<tr>
+<td title='testCases.ChatBot.questionsValidation()'><b>questionsValidation</b><br>Test class: testCases.ChatBot<br>Parameters: What is the count of patients who switched from SOLIRIS to ULTOMIRIS for NMOSD., 65, Pass, (DISTINCT "PAT_ID"),
+"PATIENT_MARKET_INSIGHTS"."DP_PATIENT",
+"TM_BCKT_TYP" ,QUARTERLY',
+"EVNT_SUB_CLSS_NM" , 'ULTOMIRIS' ,
+"INDC_NM",  'NMOSD' ,
+"PAT_ID", 
+"PATIENT_MARKET_INSIGHTS"."DP_PATIENT"  ,          "TM_BCKT_TYP",  'QUARTERLY' ,
+EVNT_SUB_CLSS_NM" , 'SOLIRIS', 
+"TM_BCKT_ID" , "TM_BCKT_ID"
+, Patient Initiations and Naive S</td>
+<td></td>
+<td>53</td>
+<td>testCases.ChatBot@4961f6af</td></tr>
+<tr>
+<td title='testCases.ChatBot.questionsValidation()'><b>questionsValidation</b><br>Test class: testCases.ChatBot<br>Parameters: How many active patients are such where prescriber is unknown?, 7, Pass, (DISTINCT "PAT_ID"),
+"PMY_PHYN_ALEXION_ID"  ,  "PATIENT_MARKET_INSIGHTS"."DP_PATIENT",
+"ACTV_STAT_IND_FLAG" ,1,
+"PMY_PHYN_ALEXION_ID" , Prescriber Unknown,
+"TM_BCKT_TYP",  'QUARTERLY'  ,
+"TM_BCKT_ID" ,-1,
+GROUP BY 
+, Active Patients</td>
+<td></td>
+<td>54</td>
+<td>testCases.ChatBot@4961f6af</td></tr>
+<tr>
+<td title='testCases.ChatBot.questionsValidation()'><b>questionsValidation</b><br>Test class: testCases.ChatBot<br>Parameters: Compare hospitalization duration between GMG and NMOSD., 24, Pass, INDC_NM,"PATIENT_MARKET_INSIGHTS"."DP_PATIENT",AVG_HSPZ_DUR,TM_BCKT_TYP,QUARTERLY,TM_BCKT_ID, Patient Events  Hospitalization</td>
+<td></td>
+<td>67</td>
+<td>testCases.ChatBot@4961f6af</td></tr>
+<tr>
+<td title='testCases.ChatBot.questionsValidation()'><b>questionsValidation</b><br>Test class: testCases.ChatBot<br>Parameters: Show prescription counts by product over the last year., 125, Pass, EVNT_SUB_CLSS_NM,"CUSTOMER_MARKET_INSIGHTS"."DP_HCP",NAIVE_NEW_STRT_ON_TRGT_DRUG_PAT_CNT,TM_BCKT_TYP,YEARLY,TM_BCKT_ID,TERR_ID,REGEXP_LIKE, Product Level Treatment </td>
+<td></td>
+<td>55</td>
+<td>testCases.ChatBot@4961f6af</td></tr>
+<tr>
+<td title='testCases.ChatBot.questionsValidation()'><b>questionsValidation</b><br>Test class: testCases.ChatBot<br>Parameters: Which HCP specialties had zero Ultomiris prescriptions in Q4 2024?, 120, Pass, "PHYN_ALEXION_SPCL","CUSTOMER_MARKET_INSIGHTS"."DP_HCP","EVNT_SUB_CLSS_NM",'ULTOMIRIS',"TM_BCKT_TYP",'QUARTERLY',"TM_BCKT_ID",20241001,0,REGEXP_LIKE, Speciality Based Prescribing </td>
+<td></td>
+<td>65</td>
+<td>testCases.ChatBot@4961f6af</td></tr>
+<tr>
+<td title='testCases.ChatBot.questionsValidation()'><b>questionsValidation</b><br>Test class: testCases.ChatBot<br>Parameters: How many GMG vs NMOSD patients were active in the last 12 months?, 84, Pass, INDC_NM, COUNT(DISTINCT "PAT_ID"), "PATIENT_MARKET_INSIGHTS"."DP_PATIENT", TM_BCKT_TYP, MONTHLY, TM_BCKT_ID, TO_CHAR(DATEADD(MONTH, -1, DATE_TRUNC('MONTH', CURRENT_DATE)), 'YYYYMMDD'), GMG, NMOSD, ACTV_STAT_IND_FLAG, Indication Comparision </td>
+<td></td>
+<td>69</td>
+<td>testCases.ChatBot@4961f6af</td></tr>
+<tr>
+<td title='testCases.ChatBot.questionsValidation()'><b>questionsValidation</b><br>Test class: testCases.ChatBot<br>Parameters: Which territory showed highest therapy discontinuations?, 63, Pass, "TERR_NM" , 
+   ("DCON_PAT_CNT") ,
+    "CUSTOMER_MARKET_INSIGHTS"."DP_HCP"  ,
+    "TM_BCKT_TYP" , 'QUARTERLY' ,
+GROUP BY  ,
+ORDER BY 
+ 
+, Regional and Territory Insights</td>
+<td></td>
+<td>87</td>
+<td>testCases.ChatBot@4961f6af</td></tr>
+<tr>
+<td title='testCases.ChatBot.questionsValidation()'><b>questionsValidation</b><br>Test class: testCases.ChatBot<br>Parameters: List drug classes used for GMG patients., 83, Pass, EVNT_CLSS_NM,"CUSTOMER_MARKET_INSIGHTS"."DP_HCP",ACTV_TRT_PAT_CNT,INDC_NM,GMG,TM_BCKT_TYP,QUARTERLY,TERR_ID,REGEXP_LIKE, Drug Class Level Insights</td>
+<td></td>
+<td>59</td>
+<td>testCases.ChatBot@4961f6af</td></tr>
+<tr>
+<td title='testCases.ChatBot.questionsValidation()'><b>questionsValidation</b><br>Test class: testCases.ChatBot<br>Parameters: How many patients restarted Ultomiris after discontinuation in Q3 2024?, 108, Pass, (DISTINCT "PAT_ID") ,  "PATIENT_MARKET_INSIGHTS"."DP_PATIENT",
+"RESTRT_IND_FLAG", 1,
+"DCONN_IND_FLAG",1,
+"EVNT_SUB_CLSS_NM" , 'ULTOMIRIS',
+"TM_BCKT_TYP" , 'QUARTERLY',
+ "TM_BCKT_ID" , '20240701', Switch and Restart Patients</td>
+<td></td>
+<td>51</td>
+<td>testCases.ChatBot@4961f6af</td></tr>
+<tr>
+<td title='testCases.ChatBot.questionsValidation()'><b>questionsValidation</b><br>Test class: testCases.ChatBot<br>Parameters: Track discontinuations due to non-compliance., 40, Pass, "PATIENT_MARKET_INSIGHTS"."DP_PATIENT", "TM_BCKT_TYP" = 'QUARTERLY', "DCONN_IND_FLAG" = 1, "COMPLIANT_IND_FLAG" = 0, Patient Compliance</td>
+<td></td>
+<td>70</td>
+<td>testCases.ChatBot@4961f6af</td></tr>
+<tr>
+<td title='testCases.ChatBot.questionsValidation()'><b>questionsValidation</b><br>Test class: testCases.ChatBot<br>Parameters: What’s the prescribing volume by territory for top 10 HCPs?, 101, Pass, , HCP Prescribing Behaviour</td>
+<td></td>
+<td>82</td>
+<td>testCases.ChatBot@4961f6af</td></tr>
+<tr>
+<td title='testCases.ChatBot.questionsValidation()'><b>questionsValidation</b><br>Test class: testCases.ChatBot<br>Parameters: How many Ultomiris patients were hospitalized in Q2 2024?, 29, Pass, EVNT_SUB_CLSS_NM, "HSPZ_CNT", "PATIENT_MARKET_INSIGHTS"."DP_PATIENT", WHERE, "TM_BCKT_TYP"'QUARTERLY', "TM_BCKT_ID" , ULTOMIRIS, Patient Events  Hospitalization</td>
+<td></td>
+<td>57</td>
+<td>testCases.ChatBot@4961f6af</td></tr>
+<tr>
+<td title='testCases.ChatBot.questionsValidation()'><b>questionsValidation</b><br>Test class: testCases.ChatBot<br>Parameters: How many patients with GMG vs. NMOSD are active in the last year?, 3, Pass, INDC_NM",
+COUNT(DISTINCT "PAT_ID"),
+"PATIENT_MARKET_INSIGHTS"."DP_PATIENT",
+ "ACTV_STAT_IND_FLAG", 1,
+"INDC_NM" ('GMG', 'NMOSD'),
+"TM_BCKT_TYP" 'YEARLY',
+"TM_BCKT_ID", -1, 
+GROUP BY,
+ORDER BY 
+ , Active Patients</td>
+<td></td>
+<td>55</td>
+<td>testCases.ChatBot@4961f6af</td></tr>
+<tr>
+<td title='testCases.ChatBot.questionsValidation()'><b>questionsValidation</b><br>Test class: testCases.ChatBot<br>Parameters: How many female patients started therapy in 2025?, 49, Pass, "PAT_ID", "PATIENT_MARKET_INSIGHTS"."DP_PATIENT", 
+WHERE, "PAT_GNDR_NM", 'Female', "NAIVE_NEW_PAT_STRT_IND_FLAG", "TM_BCKT_TYP", 'YEARLY', "TM_BCKT_ID", '2025', Patient Demographics</td>
+<td></td>
+<td>70</td>
+<td>testCases.ChatBot@4961f6af</td></tr>
+<tr>
+<td title='testCases.ChatBot.questionsValidation()'><b>questionsValidation</b><br>Test class: testCases.ChatBot<br>Parameters: Monthly breakdown of ER visits by indication in 2023, 28, Pass, 
+"INDC_NM" ,
+    "TM_BCKT_ID" ,
+    ("ER_VST_CNT") ,
+    "PATIENT_MARKET_INSIGHTS"."DP_PATIENT",
+"TM_BCKT_TYP", 'MONTHLY'
+    AND "TM_BCKT_ID" , '2023%',
+GROUP BY 
+ORDER BY 
+   
+, Patient Events  Hospitalization</td>
+<td></td>
+<td>56</td>
+<td>testCases.ChatBot@4961f6af</td></tr>
+<tr>
+<td title='testCases.ChatBot.questionsValidation()'><b>questionsValidation</b><br>Test class: testCases.ChatBot<br>Parameters: How many patients were treated under C5_INHIBITOR class?, 72, Pass, "CUSTOMER_MARKET_INSIGHTS"."DP_HCP",ACTV_TRT_PAT_CNT,EVNT_CLSS_NM,C5_INHIBITOR,TM_BCKT_TYP,QUARTERLY,TERR_ID,REGEXP_LIKE, Drug Class Level Insights</td>
+<td></td>
+<td>63</td>
+<td>testCases.ChatBot@4961f6af</td></tr>
+<tr>
+<td title='testCases.ChatBot.questionsValidation()'><b>questionsValidation</b><br>Test class: testCases.ChatBot<br>Parameters: Track quarter-wise usage of each drug class for 2022., 81, Pass, EVNT_CLSS_NM,"PATIENT_MARKET_INSIGHTS"."DP_PATIENT",PAT_ID,TM_BCKT_TYP,QUARTERLY,TM_BCKT_ID, Drug Class Level Insights</td>
+<td></td>
+<td>62</td>
+<td>testCases.ChatBot@4961f6af</td></tr>
+<tr>
+<td title='testCases.ChatBot.questionsValidation()'><b>questionsValidation</b><br>Test class: testCases.ChatBot<br>Parameters: Track ER visits month-wise for GMG patients in 2021, 22, Pass, TM_BCKT_ID,ER_VST_CNT,"PATIENT_MARKET_INSIGHTS"."DP_PATIENT",TM_BCKT_TYP,MONTHLY,TM_BCKT_ID,2021,INDC_NM,GMG,GROUP BY,ORDER BY, Patient Events  Hospitalization</td>
+<td></td>
+<td>58</td>
+<td>testCases.ChatBot@4961f6af</td></tr>
+<tr>
+<td title='testCases.ChatBot.questionsValidation()'><b>questionsValidation</b><br>Test class: testCases.ChatBot<br>Parameters: Which products had the most naive patient starts in 2024?, 128, Pass, EVNT_SUB_CLSS_NM,"PATIENT_MARKET_INSIGHTS"."DP_PATIENT",PAT_ID,NAIVE_NEW_PAT_STRT_IND_FLAG,TM_BCKT_TYP,YEARLY,TM_BCKT_ID,2024, Product Level Treatment </td>
+<td></td>
+<td>71</td>
+<td>testCases.ChatBot@4961f6af</td></tr>
+<tr>
+<td title='testCases.ChatBot.questionsValidation()'><b>questionsValidation</b><br>Test class: testCases.ChatBot<br>Parameters: What is the monthly script count by drug class?, 76, Pass, EVNT_CLSS_NM,"PATIENT_MARKET_INSIGHTS"."DP_PATIENT",EVNT_SUB_CLSS_NM,TM_BCKT_TYP,MONTHLY, Drug Class Level Insights</td>
+<td></td>
+<td>64</td>
+<td>testCases.ChatBot@4961f6af</td></tr>
+<tr>
+<td title='testCases.ChatBot.questionsValidation()'><b>questionsValidation</b><br>Test class: testCases.ChatBot<br>Parameters: Which HCP specialty initiated the most naive patients?, 116, Pass, SELECT 
+    "PHYN_ALEXION_SPCL" AS "HCP SPECIALTY",  
+    SUM("NAIVE_NEW_STRT_PAT_CNT"),
+    "CUSTOMER_MARKET_INSIGHTS"."DP_HCP",
+    "TM_BCKT_TYP" = 'QUARTERLY'
+    AND REGEXP_LIKE("TERR_ID", '.*(US0Z|US1N).*')
+GROUP BY 
+    "PHYN_ALEXION_SPCL"
+, Speciality Based Prescribing </td>
+<td></td>
+<td>54</td>
+<td>testCases.ChatBot@4961f6af</td></tr>
+<tr>
+<td title='testCases.ChatBot.questionsValidation()'><b>questionsValidation</b><br>Test class: testCases.ChatBot<br>Parameters: How has the average Dx-to-Tx gap changed over the past 3 years?, 36, Pass, INDC_NM, TM_FROM_DGN_TO_FRST_TRMT, COUNT(DISTINCT "PAT_ID"), "PATIENT_MARKET_INSIGHTS"."DP_PATIENT", WHERE, TM_BCKT_TYP, YEARLY, TM_BCKT_ID, Diagnosis to Therapy Timelines</td>
+<td></td>
+<td>73</td>
+<td>testCases.ChatBot@4961f6af</td></tr>
+<tr>
+<td title='testCases.ChatBot.questionsValidation()'><b>questionsValidation</b><br>Test class: testCases.ChatBot<br>Parameters: Average age of patients starting Ultomiris., 51, Pass, "PAT_AGE_NUM", "PATIENT_MARKET_INSIGHTS"."DP_PATIENT", WHERE, "EVNT_SUB_CLSS_NM", 'ULTOMIRIS', "NAIVE_NEW_PAT_STRT_ON_DRUG_IND_FLAG", "TM_BCKT_TYP", QUARTERLY, Patient Demographics</td>
+<td></td>
+<td>59</td>
+<td>testCases.ChatBot@4961f6af</td></tr>
+<tr>
+<td title='testCases.ChatBot.questionsValidation()'><b>questionsValidation</b><br>Test class: testCases.ChatBot<br>Parameters: What % of patients completed full treatment cycle?, 44, Pass, COMPLIANT_IND_FLAG, "PATIENT_MARKET_INSIGHTS"."DP_PATIENT", WHERE, "TM_BCKT_TYP" = 'QUARTERLY', Patient Compliance</td>
+<td></td>
+<td>62</td>
+<td>testCases.ChatBot@4961f6af</td></tr>
+<tr>
+<td title='testCases.ChatBot.questionsValidation()'><b>questionsValidation</b><br>Test class: testCases.ChatBot<br>Parameters: Show monthly treatment starts for GMG patients aged between 40 and 60., 15, Pass, TM_BCKT_ID, COUNT(DISTINCT "PAT_ID") ,"PATIENT_MARKET_INSIGHTS"."DP_PATIENT", "TM_BCKT_TYP", MONTHLY, INDC_NM, GMG, PAT_AGE_NUM, 40, 60, NAIVE_NEW_PAT_STRT_IND_FLAG, Patient Age Based Insights</td>
+<td></td>
+<td>60</td>
+<td>testCases.ChatBot@4961f6af</td></tr>
+<tr>
+<td title='testCases.ChatBot.questionsValidation()'><b>questionsValidation</b><br>Test class: testCases.ChatBot<br>Parameters: Show ER visit counts by month for GMG vs NMOSD., 87, Pass, INDC_NM, TM_BCKT_ID, ER_VST_CNT, , "PATIENT_MARKET_INSIGHTS"."DP_PATIENT", TM_BCKT_TYP, MONTHLY, GMG, NMOSD, Indication Comparision </td>
+<td></td>
+<td>55</td>
+<td>testCases.ChatBot@4961f6af</td></tr>
+<tr>
+<td title='testCases.ChatBot.questionsValidation()'><b>questionsValidation</b><br>Test class: testCases.ChatBot<br>Parameters: List patients who restarted after therapy gap., 43, Pass, PAT_ID, "PATIENT_MARKET_INSIGHTS"."DP_PATIENT", "TM_BCKT_TYP" = 'QUARTERLY', "RESTRT_IND_FLAG" = 1, Patient Compliance</td>
+<td></td>
+<td>58</td>
+<td>testCases.ChatBot@4961f6af</td></tr>
+<tr>
+<td title='testCases.ChatBot.questionsValidation()'><b>questionsValidation</b><br>Test class: testCases.ChatBot<br>Parameters: Compare naive starts for GMG between age groups 18–34 and 35–49., 13, Pass, PAT_AGE_NUM, 18, 34, 35, 49, COUNT(DISTINCT "PAT_ID"), "PATIENT_MARKET_INSIGHTS"."DP_PATIENT", INDC_NM, GMG, NAIVE_NEW_PAT_STRT_IND_FLAG, TM_BCKT_TYP, QUARTERLY, Patient Age Based Insights</td>
+<td></td>
+<td>57</td>
+<td>testCases.ChatBot@4961f6af</td></tr>
+<tr>
+<td title='testCases.ChatBot.questionsValidation()'><b>questionsValidation</b><br>Test class: testCases.ChatBot<br>Parameters: Which product had highest prescriptions in 2024?, 129, Pass, EVNT_SUB_CLSS_NM,"CUSTOMER_MARKET_INSIGHTS"."DP_HCP",ACTV_TRT_PAT_CNT,TM_BCKT_TYP,YEARLY,TM_BCKT_ID,2024,TERR_ID,REGEXP_LIKE, Product Level Treatment </td>
+<td></td>
+<td>59</td>
+<td>testCases.ChatBot@4961f6af</td></tr>
+<tr>
+<td title='testCases.ChatBot.questionsValidation()'><b>questionsValidation</b><br>Test class: testCases.ChatBot<br>Parameters: What is the average time from GMG diagnosis to treatment in 2024?, 30, Pass, TM_FROM_DGN_TO_FRST_TRMT, INDC_NM, GMG, TM_BCKT_TYP, YEARLY, TM_BCKT_ID, 2024, Diagnosis to Therapy Timelines</td>
+<td></td>
+<td>65</td>
+<td>testCases.ChatBot@4961f6af</td></tr>
+<tr>
+<td title='testCases.ChatBot.questionsValidation()'><b>questionsValidation</b><br>Test class: testCases.ChatBot<br>Parameters: Which territories have the highest Ultomiris prescriptions?, 53, Pass, , Regional and Territory Insights</td>
+<td></td>
+<td>74</td>
+<td>testCases.ChatBot@4961f6af</td></tr>
+<tr>
+<td title='testCases.ChatBot.questionsValidation()'><b>questionsValidation</b><br>Test class: testCases.ChatBot<br>Parameters: What is the prescribing volume by HCP specialty in 2024?, 114, Pass, "PHYN_ALEXION_SPCL","CUSTOMER_MARKET_INSIGHTS"."DP_HCP","TM_BCKT_TYP",'YEARLY'"TM_BCKT_ID",'2024',REGEXP_LIKE, "PHYN_ALEXION_SPCL", Speciality Based Prescribing </td>
+<td></td>
+<td>56</td>
+<td>testCases.ChatBot@4961f6af</td></tr>
+<tr>
+<td title='testCases.ChatBot.questionsValidation()'><b>questionsValidation</b><br>Test class: testCases.ChatBot<br>Parameters: How many GMG Ultomiris patients were aged between 18 and 34?, 67, Pass, "TM_BCKT_TYP", 
+"TM_BCKT_ID", 
+(DISTINCT "PAT_ID"),
+ "PATIENT_MARKET_INSIGHTS"."DP_PATIENT",
+"INDC_NM", 'GMG' ,
+"EVNT_SUB_CLSS_NM", 'ULTOMIRIS,' 
+"PAT_AGE_NUM" BETWEEN 18 AND 34,
+"TM_BCKT_TYP" , 'QUARTERLY',
+GROUP BY 
+ORDER BY 
+, Patient Initiations and Naive S</td>
+<td></td>
+<td>54</td>
+<td>testCases.ChatBot@4961f6af</td></tr>
+<tr>
+<td title='testCases.ChatBot.questionsValidation()'><b>questionsValidation</b><br>Test class: testCases.ChatBot<br>Parameters: How many patients had more than 1 hospital admission?, 26, Pass, "PATIENT_MARKET_INSIGHTS"."DP_PATIENT",PAT_ID,HSPZ_CNT,TM_BCKT_TYP,QUARTERLY, Patient Events  Hospitalization</td>
+<td></td>
+<td>57</td>
+<td>testCases.ChatBot@4961f6af</td></tr>
+<tr>
+<td title='testCases.ChatBot.questionsValidation()'><b>questionsValidation</b><br>Test class: testCases.ChatBot<br>Parameters: Compare compliance rates between GMG and NMOSD patients., 88, Pass, INDC_NM, COMPLIANT_IND_FLAG, "PATIENT_MARKET_INSIGHTS"."DP_PATIENT", TM_BCKT_TYP, QUARTERLY, GMG, NMOSD, Indication Comparision </td>
+<td></td>
+<td>59</td>
+<td>testCases.ChatBot@4961f6af</td></tr>
+<tr>
+<td title='testCases.ChatBot.questionsValidation()'><b>questionsValidation</b><br>Test class: testCases.ChatBot<br>Parameters: Give me GMG Ultomiris patient count for age group between 70 to 80., 68, Pass, "TM_BCKT_TYP", 
+"TM_BCKT_ID", 
+(DISTINCT "PAT_ID"),
+ "PATIENT_MARKET_INSIGHTS"."DP_PATIENT",
+"INDC_NM", 'GMG' ,
+"EVNT_SUB_CLSS_NM", 'ULTOMIRIS,' 
+"PAT_AGE_NUM" BETWEEN 70 AND 80,
+"TM_BCKT_TYP" , 'QUARTERLY',
+GROUP BY 
+ORDER BY 
+, Patient Initiations and Naive S</td>
+<td></td>
+<td>60</td>
+<td>testCases.ChatBot@4961f6af</td></tr>
+<tr>
+<td title='testCases.ChatBot.questionsValidation()'><b>questionsValidation</b><br>Test class: testCases.ChatBot<br>Parameters: List Physician specialties and corresponding active patient counts., 121, Pass, SELECT 
+    "PHYN_ALEXION_SPCL", 
+    SUM("ACTV_PAT_CNT"),
+    "CUSTOMER_MARKET_INSIGHTS"."DP_HCP",
+    "TM_BCKT_TYP" , 'QUARTERLY'  ,
+     "TM_BCKT_ID" LIKE TO_CHAR(DATEADD(QUARTER, -1, DATE_TRUNC('QUARTER', CURRENT_DATE)), 'YYYYMMDD'),
+    AND REGEXP_LIKE("TERR_ID", '.*(US0Z|US1N).*'),
+GROUP BY 
+    "PHYN_ALEXION_SPCL"
+, Speciality Based Prescribing </td>
+<td></td>
+<td>62</td>
+<td>testCases.ChatBot@4961f6af</td></tr>
+<tr>
+<td title='testCases.ChatBot.questionsValidation()'><b>questionsValidation</b><br>Test class: testCases.ChatBot<br>Parameters: What is the counts of new patients starting on Ultomiris for the first time with no prior Soliris history , 66, Pass, 
+
+        "TM_BCKT_TYP",
+        "TM_BCKT_ID",
+        "PAT_ID",
+        "PATIENT_MARKET_INSIGHTS"."DP_PATIENT",
+        "EVNT_SUB_CLSS_NM" ,'ULTOMIRIS' ,
+        "NAIVE_NEW_PAT_STRT_ON_DRUG_IND_FLAG" , 1    ,
+    LEFT JOIN      ,
+        "EVNT_SUB_CLSS_NM" ,'SOLIRIS',
+GROUP BY ,
+ORDER BY 
+, Patient Initiations and Naive S</td>
+<td></td>
+<td>57</td>
+<td>testCases.ChatBot@4961f6af</td></tr>
+<tr>
+<td title='testCases.ChatBot.questionsValidation()'><b>questionsValidation</b><br>Test class: testCases.ChatBot<br>Parameters: Which indication has more active patients aged 60+?, 89, Pass, INDC_NM, COUNT(DISTINCT "PAT_ID"), "PATIENT_MARKET_INSIGHTS"."DP_PATIENT", , TM_BCKT_TYP, QUARTERLY, TM_BCKT_ID, TO_CHAR(DATEADD(QUARTER, -1, DATE_TRUNC('QUARTER', CURRENT_DATE)), 'YYYYMMDD'), ACTV_STAT_IND_FLAG, PAT_AGE_NUM, 60, Indication Comparision </td>
+<td></td>
+<td>63</td>
+<td>testCases.ChatBot@4961f6af</td></tr>
+<tr>
+<td title='testCases.ChatBot.questionsValidation()'><b>questionsValidation</b><br>Test class: testCases.ChatBot<br>Parameters: How many active patients are aged 65 and above in 2025?, 17, Pass, COUNT(DISTINCT "PAT_ID"), "PATIENT_MARKET_INSIGHTS"."DP_PATIENT", TM_BCKT_TYP, YEARLY, TM_BCKT_ID, 2025, PAT_AGE_NUM, 65, ACTV_STAT_IND_FLAG, Patient Age Based Insights</td>
+<td></td>
+<td>54</td>
+<td>testCases.ChatBot@4961f6af</td></tr>
+<tr>
+<td title='testCases.ChatBot.questionsValidation()'><b>questionsValidation</b><br>Test class: testCases.ChatBot<br>Parameters: Which class had highest new initiations in Q2 2024?, 78, Pass, EVNT_CLSS_NM,"PATIENT_MARKET_INSIGHTS"."DP_PATIENT",NAIVE_NEW_PAT_STRT_ON_DCLS_IND_FLAG,TM_BCKT_TYP,QUARTERLY,TM_BCKT_ID, Drug Class Level Insights</td>
+<td></td>
+<td>54</td>
+<td>testCases.ChatBot@4961f6af</td></tr>
+<tr>
+<td title='testCases.ChatBot.questionsValidation()'><b>questionsValidation</b><br>Test class: testCases.ChatBot<br>Parameters: Show switch patients from SOLIRIS to ULTOMIRIS in 2023 vs 2024., 111, Pass, , Switch and Restart Patients</td>
+<td></td>
+<td>67</td>
+<td>testCases.ChatBot@4961f6af</td></tr>
+<tr>
+<td title='testCases.ChatBot.questionsValidation()'><b>questionsValidation</b><br>Test class: testCases.ChatBot<br>Parameters: Show monthly drop-off trends for Ultomiris., 42, Pass, TM_BCKT_ID, "PATIENT_MARKET_INSIGHTS"."DP_PATIENT", "TM_BCKT_TYP" , 'MONTHLY', "EVNT_SUB_CLSS_NM" , 'ULTOMIRIS', "DCONN_IND_FLAG", Patient Compliance</td>
+<td></td>
+<td>56</td>
+<td>testCases.ChatBot@4961f6af</td></tr>
+<tr>
+<td title='testCases.ChatBot.questionsValidation()'><b>questionsValidation</b><br>Test class: testCases.ChatBot<br>Parameters: How many hospitalized patients were diagnosed with NMOSD?, 23, Pass, "PATIENT_MARKET_INSIGHTS"."DP_PATIENT",PAT_ID,INDC_NM,NMOSD,EVNT_TYP_NM,diagnosis,HSPZ_CNT,TM_BCKT_TYP,QUARTERLY, Patient Events  Hospitalization</td>
+<td></td>
+<td>52</td>
+<td>testCases.ChatBot@4961f6af</td></tr>
+<tr>
+<td title='testCases.ChatBot.questionsValidation()'><b>questionsValidation</b><br>Test class: testCases.ChatBot<br>Parameters: Which has more new HCP prescribers: GMG or NMOSD?, 91, Pass, INDC_NM, COUNT(DISTINCT "PMY_PHYN_ALEXION_ID"), "CUSTOMER_MARKET_INSIGHTS"."DP_HCP", TM_BCKT_TYP, QUARTERLY, GMG, NMOSD, Indication Comparision </td>
+<td></td>
+<td>60</td>
+<td>testCases.ChatBot@4961f6af</td></tr>
+<tr>
+<td title='testCases.ChatBot.questionsValidation()'><b>questionsValidation</b><br>Test class: testCases.ChatBot<br>Parameters: Show patient count by gender., 47, Pass, "PAT_GNDR_NM", "PAT_ID", "PATIENT_MARKET_INSIGHTS"."DP_PATIENT", 
+WHERE, "TM_BCKT_TYP" = 'QUARTERLY', Patient Demographics</td>
+<td></td>
+<td>51</td>
+<td>testCases.ChatBot@4961f6af</td></tr>
+<tr>
+<td title='testCases.ChatBot.questionsValidation()'><b>questionsValidation</b><br>Test class: testCases.ChatBot<br>Parameters: Show HCP count by region in 2024., 54, Pass, 
+ "RGN_RPT_NM" , 
+ (DISTINCT "PMY_PHYN_ALEXION_ID"),
+ "CUSTOMER_MARKET_INSIGHTS"."DP_HCP"
+"TM_BCKT_TYP" , 'YEARLY'
+ "TM_BCKT_ID" , '2024'
+GROUP BY 
+ORDER BY 
+ 
+, Regional and Territory Insights</td>
+<td></td>
+<td>51</td>
+<td>testCases.ChatBot@4961f6af</td></tr>
+<tr>
+<td title='testCases.ChatBot.questionsValidation()'><b>questionsValidation</b><br>Test class: testCases.ChatBot<br>Parameters: Which drug class has the highest discontinuation rate?, 77, Pass, EVNT_CLSS_NM,"PATIENT_MARKET_INSIGHTS"."DP_PATIENT",DCONN_IND_FLAG,TM_BCKT_TYP,QUARTERLY, Drug Class Level Insights</td>
+<td></td>
+<td>53</td>
+<td>testCases.ChatBot@4961f6af</td></tr>
+<tr>
+<td title='testCases.ChatBot.questionsValidation()'><b>questionsValidation</b><br>Test class: testCases.ChatBot<br>Parameters: Rank drugs by number of newly treated patients., 131, Pass, EVNT_SUB_CLSS_NM,"CUSTOMER_MARKET_INSIGHTS"."DP_HCP",NAIVE_NEW_STRT_PAT_CNT,TM_BCKT_TYP,QUARTERLY,TERR_ID,REGEXP_LIKE, Product Level Treatment </td>
+<td></td>
+<td>58</td>
+<td>testCases.ChatBot@4961f6af</td></tr>
+<tr>
+<td title='testCases.ChatBot.questionsValidation()'><b>questionsValidation</b><br>Test class: testCases.ChatBot<br>Parameters: Which month in 2024 had highest ER visits among Ultomiris users?, 25, Pass, TM_BCKT_ID,"PATIENT_MARKET_INSIGHTS"."DP_PATIENT",ER_VST_CNT,EVNT_SUB_CLSS_NM,ULTOMIRIS,TM_BCKT_TYP,MONTHLY, Patient Events  Hospitalization</td>
+<td></td>
+<td>59</td>
+<td>testCases.ChatBot@4961f6af</td></tr>
+<tr>
+<td title='testCases.ChatBot.questionsValidation()'><b>questionsValidation</b><br>Test class: testCases.ChatBot<br>Parameters: Rank drug classes by number of active patients., 79, Pass, EVNT_CLSS_NM,"PATIENT_MARKET_INSIGHTS"."DP_PATIENT",PAT_ID,ACTV_STAT_IND_FLAG,TM_BCKT_TYP,QUARTERLY,TM_BCKT_ID, Drug Class Level Insights</td>
+<td></td>
+<td>62</td>
+<td>testCases.ChatBot@4961f6af</td></tr>
+<tr>
+<td title='testCases.ChatBot.questionsValidation()'><b>questionsValidation</b><br>Test class: testCases.ChatBot<br>Parameters: List number of infections among active Ultomiris patients., 21, Pass, "PATIENT_MARKET_INSIGHTS"."DP_PATIENT",IFCTN_CNT,ACTV_STAT_IND_FLAG,EVNT_SUB_CLSS_NM,ULTOMIRIS,TM_BCKT_TYP,QUARTERLY,TM_BCKT_ID, Patient Events  Hospitalization</td>
+<td></td>
+<td>53</td>
+<td>testCases.ChatBot@4961f6af</td></tr>
+<tr>
+<td title='testCases.ChatBot.questionsValidation()'><b>questionsValidation</b><br>Test class: testCases.ChatBot<br>Parameters: Which regions have the most HCPs prescribing Ultomiris?, 55, Pass, , Regional and Territory Insights</td>
+<td></td>
+<td>52</td>
+<td>testCases.ChatBot@4961f6af</td></tr>
+<tr>
+<td title='testCases.ChatBot.questionsValidation()'><b>questionsValidation</b><br>Test class: testCases.ChatBot<br>Parameters: Number of patients by indication that are active in past 12 months?, 70, Pass, "INDC_NM",(DISTINCT "PAT_ID"),"PATIENT_MARKET_INSIGHTS"."DP_PATIENT","ACTV_STAT_IND_FLAG", 1,"TM_BCKT_TYP" , 'MONTHLY', "TM_BCKT_ID" , -1,GROUP BY, Patient Initiations and Naive S</td>
+<td></td>
+<td>56</td>
+<td>testCases.ChatBot@4961f6af</td></tr>
+<tr>
+<td title='testCases.ChatBot.questionsValidation()'><b>questionsValidation</b><br>Test class: testCases.ChatBot<br>Parameters: Compare age profiles across GMG and NMOSD., 50, Pass, "INDC_NM", "PAT_AGE_NUM", "PAT_ID", "PATIENT_MARKET_INSIGHTS"."DP_PATIENT", WHERE, "INDC_NM", 'GMG', 'NMOSD', "TM_BCKT_TYP", 'QUARTERLY', GROUP BY, Patient Demographics</td>
+<td></td>
+<td>59</td>
+<td>testCases.ChatBot@4961f6af</td></tr>
+<tr>
+<td title='testCases.ChatBot.questionsValidation()'><b>questionsValidation</b><br>Test class: testCases.ChatBot<br>Parameters: What is the distribution of script count by HCP specialization?, 100, Pass, , HCP Prescribing Behaviour</td>
+<td></td>
+<td>67</td>
+<td>testCases.ChatBot@4961f6af</td></tr>
+<tr>
+<td title='testCases.ChatBot.questionsValidation()'><b>questionsValidation</b><br>Test class: testCases.ChatBot<br>Parameters: Give me monthly active patient count for year 2024., 71, Pass, 
+    "TM_BCKT_TYP" , 
+    "TM_BCKT_ID" , 
+    "ACTIVE PATIENT COUNT",
+    "PATIENT_MARKET_INSIGHTS"."DP_PATIENT",
+    "TM_BCKT_TYP" , 'MONTHLY',
+   "TM_BCKT_ID" , '2024',
+     "ACTV_STAT_IND_FLAG" , 1,
+GROUP BY ,
+ORDER BY 
+    
+, Patient Initiations and Naive S</td>
+<td></td>
+<td>55</td>
+<td>testCases.ChatBot@4961f6af</td></tr>
+<tr>
+<td title='testCases.ChatBot.questionsValidation()'><b>questionsValidation</b><br>Test class: testCases.ChatBot<br>Parameters: List active patients aged 65 and above., 46, Pass, PAT_ID, "PATIENT_MARKET_INSIGHTS"."DP_PATIENT", WHERE, "PAT_AGE_NUM" >= 65, "ACTV_STAT_IND_FLAG" = 1, "TM_BCKT_TYP" = 'QUARTERLY', "TM_BCKT_ID", Patient Demographics</td>
+<td></td>
+<td>52</td>
+<td>testCases.ChatBot@4961f6af</td></tr>
+<tr>
+<td title='testCases.ChatBot.questionsValidation()'><b>questionsValidation</b><br>Test class: testCases.ChatBot<br>Parameters: What is the count of restarting patients by Indication, Event Sub Class and Time Bucket for Q3 2024, 107, Pass, "INDC_NM",
+"EVNT_SUB_CLSS_NM",
+"TM_BCKT_TYP",
+"TM_BCKT_ID",
+DISTINCT "PAT_ID") ,
+"PATIENT_MARKET_INSIGHTS"."DP_PATIENT",
+"RESTRT_IND_FLAG",1,
+"TM_BCKT_TYP" ,'QUARTERLY',
+"TM_BCKT_ID",  '20240701',
+GROUP BY ,
+ORDER BY 
+, Switch and Restart Patients</td>
+<td></td>
+<td>121</td>
+<td>testCases.ChatBot@4961f6af</td></tr>
+<tr>
+<td title='testCases.ChatBot.questionsValidation()'><b>questionsValidation</b><br>Test class: testCases.ChatBot<br>Parameters: Compare the average patient age between GMG and NMOSD., 85, Pass, INDC_NM, AVG, PAT_AGE_NUM, "PATIENT_MARKET_INSIGHTS"."DP_PATIENT", TM_BCKT_TYP, QUARTERLY, GMG, NMOSD, Indication Comparision </td>
+<td></td>
+<td>49</td>
+<td>testCases.ChatBot@4961f6af</td></tr>
+<tr>
+<td title='testCases.ChatBot.questionsValidation()'><b>questionsValidation</b><br>Test class: testCases.ChatBot<br>Parameters: Which specialties are prescribing Ultomiris, and how does prescribing volume compare across specialties?, 93, Pass, "PHYN_ALEXION_SPCL",   SUM("NAIVE_NEW_STRT_ON_TRGT_DRUG_PAT_CNT"),    "CUSTOMER_MARKET_INSIGHTS"."DP_HCP",
+"EVNT_SUB_CLSS_NM" , 'ULTOMIRIS',
+"TM_BCKT_TYP" , 'QUARTERLY',
+GROUP BY, 
+ORDER BY 
+, HCP Prescribing Behaviour</td>
+<td></td>
+<td>58</td>
+<td>testCases.ChatBot@4961f6af</td></tr>
+<tr>
+<td title='testCases.ChatBot.questionsValidation()'><b>questionsValidation</b><br>Test class: testCases.ChatBot<br>Parameters: Which HCPs initiated the highest number of new GMG patients in the past 6 months?, 98, Pass, "PHYN_NM","NAIVE_NEW_STRT_PAT_CNT", 
+"CUSTOMER_MARKET_INSIGHTS"."DP_HCP",    "INDC_NM",'GMG',"TM_BCKT_TYP",'MONTHLY',
+"TM_BCKT_ID", -5,GROUP BY,ORDER BY
+, HCP Prescribing Behaviour</td>
+<td></td>
+<td>70</td>
+<td>testCases.ChatBot@4961f6af</td></tr>
+<tr>
+<td title='testCases.ChatBot.questionsValidation()'><b>questionsValidation</b><br>Test class: testCases.ChatBot<br>Parameters: Calculate switch from one branded product to another by time bucket., 105, Pass, , Switch and Restart Patients</td>
+<td></td>
+<td>115</td>
+<td>testCases.ChatBot@4961f6af</td></tr>
+<tr>
+<td title='testCases.ChatBot.questionsValidation()'><b>questionsValidation</b><br>Test class: testCases.ChatBot<br>Parameters: How many patients had therapy initiated more than 6 months after diagnosis?, 33, Pass, PAT_ID, WHERE, TM_FROM_DGN_TO_FRST_TRMT, 180, TM_BCKT_TYP, QUARTERLY, Diagnosis to Therapy Timelines</td>
+<td></td>
+<td>52</td>
+<td>testCases.ChatBot@4961f6af</td></tr>
+<tr>
+<td title='testCases.ChatBot.questionsValidation()'><b>questionsValidation</b><br>Test class: testCases.ChatBot<br>Parameters: List the top 20 Ultomiris prescribers along with their total prescription numbers, 97, Pass, "PHYN_NM", 
+SUM("NAIVE_NEW_STRT_ON_TRGT_DRUG_PAT_CN"),
+"CUSTOMER_MARKET_INSIGHTS"."DP_HCP",     "EVNT_SUB_CLSS_NM" , 'ULTOMIRIS',
+"TM_BCKT_TYP" , 'QUARTERLY',
+GROUP BY,ORDER BY,20, HCP Prescribing Behaviour</td>
+<td></td>
+<td>76</td>
+<td>testCases.ChatBot@4961f6af</td></tr>
+<tr>
+<td title='testCases.ChatBot.questionsValidation()'><b>questionsValidation</b><br>Test class: testCases.ChatBot<br>Parameters: Which HCPs have the shortest diagnosis-to-treatment times?, 37, Pass, PMY_PHYN_ALEXION_ID, TM_FROM_DGN_TO_FRST_TRMT, "PATIENT_MARKET_INSIGHTS"."DP_PATIENT", TM_BCKT_TYP, QUARTERLY, GROUP BY, Diagnosis to Therapy Timelines</td>
+<td></td>
+<td>53</td>
+<td>testCases.ChatBot@4961f6af</td></tr>
+<tr>
+<td title='testCases.ChatBot.questionsValidation()'><b>questionsValidation</b><br>Test class: testCases.ChatBot<br>Parameters: Give the product wise active patient count for Q2 2025?, 126, Pass, EVNT_SUB_CLSS_NM, "PATIENT_MARKET_INSIGHTS"."DP_PATIENT", PAT_ID, TM_BCKT_TYP, QUARTERLY, TM_BCKT_ID, EVNT_TYP_NM, TREATMENT, Product Level Treatment </td>
+<td></td>
+<td>53</td>
+<td>testCases.ChatBot@4961f6af</td></tr>
+<tr>
+<td title='testCases.ChatBot.questionsValidation()'><b>questionsValidation</b><br>Test class: testCases.ChatBot<br>Parameters: Rank the top 15 prescribers by total naive starts across all indications., 95, Pass, "PHYN_NM","CUSTOMER_MARKET_INSIGHTS"."DP_HCP","TM_BCKT_TYP", 'QUARTERLY',
+GROUP BY,ORDER BY,15, HCP Prescribing Behaviour</td>
+<td></td>
+<td>59</td>
+<td>testCases.ChatBot@4961f6af</td></tr>
+<tr>
+<td title='testCases.ChatBot.questionsValidation()'><b>questionsValidation</b><br>Test class: testCases.ChatBot<br>Parameters: Which drug class shows highest naive patient count?, 80, Pass, EVNT_CLSS_NM,"PATIENT_MARKET_INSIGHTS"."DP_PATIENT",PAT_ID, NAIVE_NEW_PAT_STRT_ON_DCLS_IND_FLAG ,TM_BCKT_TYP,QUARTERLY,TM_BCKT_ID, Drug Class Level Insights</td>
+<td></td>
+<td>55</td>
+<td>testCases.ChatBot@4961f6af</td></tr>
+<tr>
+<td title='testCases.ChatBot.questionsValidation()'><b>questionsValidation</b><br>Test class: testCases.ChatBot<br>Parameters: Which drug class is most commonly prescribed for NMOSD?, 82, Pass, EVNT_CLSS_NM,"CUSTOMER_MARKET_INSIGHTS"."DP_HCP",ACTV_TRT_PAT_CNT,INDC_NM,NMOSD,TM_BCKT_TYP,QUARTERLY,TERR_ID,REGEXP_LIKE, Drug Class Level Insights</td>
+<td></td>
+<td>58</td>
+<td>testCases.ChatBot@4961f6af</td></tr>
+<tr>
+<td title='testCases.ChatBot.questionsValidation()'><b>questionsValidation</b><br>Test class: testCases.ChatBot<br>Parameters: Active patients with GMG, 5, Pass, COUNT(DISTINCT "PAT_ID") ,  
+"INDC_NM",    "PATIENT_MARKET_INSIGHTS"."DP_PATIENT"  
+"ACTV_STAT_IND_FLAG" , 1,  
+"INDC_NM" , 'GMG' ,
+ "TM_BCKT_TYP", 'QUARTERLY'  
+ "TM_BCKT_ID"  ,-1,
+GROUP BY  
+, Active Patients</td>
+<td></td>
+<td>52</td>
+<td>testCases.ChatBot@4961f6af</td></tr>
+<tr>
+<td title='testCases.ChatBot.questionsValidation()'><b>questionsValidation</b><br>Test class: testCases.ChatBot<br>Parameters: What is the average time from diagnosis to treatment for patients aged 70+?, 14, Pass, TM_FROM_DGN_TO_FRST_TRMT, PAT_AGE_NUM, 70, TM_BCKT_TYP, QUARTERLY, Patient Age Based Insights</td>
+<td></td>
+<td>51</td>
+<td>testCases.ChatBot@4961f6af</td></tr>
+<tr>
+<td title='testCases.ChatBot.questionsValidation()'><b>questionsValidation</b><br>Test class: testCases.ChatBot<br>Parameters: Which HCPs have the highest new patient initiations?, 92, Pass, "PHYN_NM", 
+SUM("NAIVE_NEW_STRT_PAT_CNT"),
+"CUSTOMER_MARKET_INSIGHTS"."DP_HCP",
+"TM_BCKT_TYP" , 'QUARTERLY',
+GROUP BY, 
+ORDER BY 
+, HCP Prescribing Behaviour</td>
+<td></td>
+<td>68</td>
+<td>testCases.ChatBot@4961f6af</td></tr>
+<tr>
+<td title='testCases.ChatBot.questionsValidation()'><b>questionsValidation</b><br>Test class: testCases.ChatBot<br>Parameters: Give breakdown of restart patients by product in Q2 2024., 112, Pass, "EVNT_SUB_CLSS_NM",
+DISTINCT, "PAT_ID",
+"PATIENT_MARKET_INSIGHTS"."DP_PATIENT",
+"TM_BCKT_TYP" , 'QUARTERLY',
+"TM_BCKT_ID" , '20240401',
+"RESTRT_IND_FLAG" , 1,
+GROUP BY ,
+ORDER BY, Switch and Restart Patients</td>
+<td></td>
+<td>55</td>
+<td>testCases.ChatBot@4961f6af</td></tr>
+<tr>
+<td title='testCases.ChatBot.questionsValidation()'><b>questionsValidation</b><br>Test class: testCases.ChatBot<br>Parameters: Show naive starts by Physician specialty in Q1 2025., 118, Pass, SELECT 
+    "PHYN_ALEXION_SPCL",
+    SUM("NAIVE_NEW_STRT_PAT_CNT"),
+    "CUSTOMER_MARKET_INSIGHTS"."DP_HCP"
+,
+    "TM_BCKT_TYP" , 'QUARTERLY' ,
+     "TM_BCKT_ID" = TO_CHAR(DATE_TRUNC('QUARTER', TO_DATE('2025-01-01', 'YYYY-MM-DD')), 'YYYYMMDD'),
+    AND REGEXP_LIKE("TERR_ID", '.*(US0Z|US1N).*')
+GROUP BY 
+    "PHYN_ALEXION_SPCL"
+, Speciality Based Prescribing </td>
+<td></td>
+<td>65</td>
+<td>testCases.ChatBot@4961f6af</td></tr>
+<tr>
+<td title='testCases.ChatBot.questionsValidation()'><b>questionsValidation</b><br>Test class: testCases.ChatBot<br>Parameters: Compare ER visits across different drug classes., 75, Pass, EVNT_CLSS_NM,"PATIENT_MARKET_INSIGHTS"."DP_PATIENT",ER_VST_CNT,TM_BCKT_TYP,QUARTERLY, Drug Class Level Insights</td>
+<td></td>
+<td>58</td>
+<td>testCases.ChatBot@4961f6af</td></tr>
+<tr>
+<td title='testCases.ChatBot.questionsValidation()'><b>questionsValidation</b><br>Test class: testCases.ChatBot<br>Parameters: Which specialties prescribe both NMOSD and GMG treatments?, 122, Pass, "PHYN_ALEXION_SPCL","CUSTOMER_MARKET_INSIGHTS"."DP_HCP","INDC_NM",NMOSD, GMG,"TM_BCKT_TYP",'QUARTERLY', "TM_BCKT_ID",-1,REGEXP_LIKE,GROUP BY , Speciality Based Prescribing </td>
+<td></td>
+<td>72</td>
+<td>testCases.ChatBot@4961f6af</td></tr>
+<tr>
+<td title='testCases.ChatBot.questionsValidation()'><b>questionsValidation</b><br>Test class: testCases.ChatBot<br>Parameters: What is the total script count for Ultomiris in 2024?, 123, Pass, "CUSTOMER_MARKET_INSIGHTS"."DP_HCP",NAIVE_NEW_STRT_ON_TRGT_DRUG_PAT_CNT,EVNT_SUB_CLSS_NM,ULTOMIRIS,TM_BCKT_TYP,YEARLY,TM_BCKT_ID,2024,TERR_ID,REGEXP_LIKE, Product Level Treatment </td>
+<td></td>
+<td>66</td>
+<td>testCases.ChatBot@4961f6af</td></tr>
+<tr>
+<td title='testCases.ChatBot.questionsValidation()'><b>questionsValidation</b><br>Test class: testCases.ChatBot<br>Parameters: Give the top 5 regions that showed the highest growth in Ultomiris patients in 2024 compared to 2023?, 57, Pass, SELECT 
+    "MRKT_NM" AS "REGION",
+    COUNT(DISTINCT "PAT_ID") ,
+
+    "PATIENT_MARKET_INSIGHTS"."DP_PATIENT"
+,
+    "TM_BCKT_TYP" , 'QUARTERLY'
+    AND "EVNT_SUB_CLSS_NM" , 'ULTOMIRIS'
+GROUP BY 
+    "MRKT_NM"
+,
+LIMIT 1;, Regional and Territory Insights</td>
+<td></td>
+<td>39</td>
+<td>testCases.ChatBot@4961f6af</td></tr>
+<tr>
+<td title='testCases.ChatBot.questionsValidation()'><b>questionsValidation</b><br>Test class: testCases.ChatBot<br>Parameters: Compare GMG prescriptions across HCP specialties., 115, Pass, "PHYN_ALEXION_SPCL",COUNT(DISTINCT "PMY_PHYN_ALEXION_ID"),"CUSTOMER_MARKET_INSIGHTS"."DP_HCP","INDC_NM",'GMG',"TM_BCKT_TYP", 'QUARTERLY',REGEXP_LIKE, Speciality Based Prescribing </td>
+<td></td>
+<td>53</td>
+<td>testCases.ChatBot@4961f6af</td></tr>
+<tr>
+<td title='testCases.ChatBot.questionsValidation()'><b>questionsValidation</b><br>Test class: testCases.ChatBot<br>Parameters: Compare regional hospitalization rates for Ultomiris patients., 62, Pass, , Regional and Territory Insights</td>
+<td></td>
+<td>35</td>
+<td>testCases.ChatBot@4961f6af</td></tr>
+<tr>
+<td title='testCases.ChatBot.questionsValidation()'><b>questionsValidation</b><br>Test class: testCases.ChatBot<br>Parameters: Which regions have the highest prescribing HCPs for Ultomiris?, 99, Pass, , HCP Prescribing Behaviour</td>
+<td></td>
+<td>66</td>
+<td>testCases.ChatBot@4961f6af</td></tr>
+<tr>
+<td title='testCases.ChatBot.questionsValidation()'><b>questionsValidation</b><br>Test class: testCases.ChatBot<br>Parameters: What’s the average Dx-to-Tx gap for GMG vs NMOSD?, 90, Pass, INDC_NM, AVG, TM_FROM_DGN_TO_FRST_TRMT, "PATIENT_MARKET_INSIGHTS"."DP_PATIENT", TM_BCKT_TYP, QUARTERLY, GMG, NMOSD, Indication Comparision </td>
+<td></td>
+<td>56</td>
+<td>testCases.ChatBot@4961f6af</td></tr>
+<tr>
+<td title='testCases.ChatBot.questionsValidation()'><b>questionsValidation</b><br>Test class: testCases.ChatBot<br>Parameters: What is the average rehab duration per patient?, 27, Pass, INDC_NM,"PATIENT_MARKET_INSIGHTS"."DP_PATIENT",AVG_REHABILIATION_DUR,TM_BCKT_TYP,QUARTERLY,TM_BCKT_ID, Patient Events  Hospitalization</td>
+<td></td>
+<td>65</td>
+<td>testCases.ChatBot@4961f6af</td></tr>
+<tr>
+<td title='testCases.ChatBot.questionsValidation()'><b>questionsValidation</b><br>Test class: testCases.ChatBot<br>Parameters: What is the longest recorded delay from diagnosis to treatment start?, 38, Pass, MAX, TM_FROM_DGN_TO_FRST_TRMT, TM_BCKT_TYP, QUARTERLY, Diagnosis to Therapy Timelines</td>
+<td></td>
+<td>54</td>
+<td>testCases.ChatBot@4961f6af</td></tr>
+<tr>
+<td title='testCases.ChatBot.questionsValidation()'><b>questionsValidation</b><br>Test class: testCases.ChatBot<br>Parameters: What percentage of NMOSD patients visited ER last quarter?, 19, Pass, INDC_NM,"PATIENT_MARKET_INSIGHTS"."DP_PATIENT",PAT_ID,ER_VST_CNT,TM_BCKT_TYP,QUARTERLY,TM_BCKT_ID, Patient Events  Hospitalization</td>
+<td></td>
+<td>52</td>
+<td>testCases.ChatBot@4961f6af</td></tr>
+<tr>
+<td title='testCases.ChatBot.questionsValidation()'><b>questionsValidation</b><br>Test class: testCases.ChatBot<br>Parameters: Which indication has a higher therapy restart rate?, 86, Pass, INDC_NM, RESTRT_IND_FLAG, "PATIENT_MARKET_INSIGHTS"."DP_PATIENT", , TM_BCKT_TYP, QUARTERLY, Indication Comparision </td>
+<td></td>
+<td>52</td>
+<td>testCases.ChatBot@4961f6af</td></tr>
+<tr>
+<td title='testCases.ChatBot.questionsValidation()'><b>questionsValidation</b><br>Test class: testCases.ChatBot<br>Parameters: List discontinued patient count by product name., 130, Pass, EVNT_SUB_CLSS_NM,"PATIENT_MARKET_INSIGHTS"."DP_PATIENT",PAT_ID,DCONN_IND_FLAG,TM_BCKT_TYP,QUARTERLY, Product Level Treatment </td>
+<td></td>
+<td>54</td>
+<td>testCases.ChatBot@4961f6af</td></tr>
+<tr>
+<td title='testCases.ChatBot.questionsValidation()'><b>questionsValidation</b><br>Test class: testCases.ChatBot<br>Parameters: Show active patients by region for this year., 59, Pass, "MRKT_NM" , 
+(DISTINCT "PAT_ID") ,
+"PATIENT_MARKET_INSIGHTS"."DP_PATIENT",
+"TM_BCKT_TYP", 'MONTHLY' ,
+"TM_BCKT_ID" ,
+"ACTV_STAT_IND_FLAG" , 1
+GROUP BY 
+ORDER BY 
+, Regional and Territory Insights</td>
+<td></td>
+<td>67</td>
+<td>testCases.ChatBot@4961f6af</td></tr>
+<tr>
+<td title='testCases.ChatBot.questionsValidation()'><b>questionsValidation</b><br>Test class: testCases.ChatBot<br>Parameters: List all drugs in ANTI_CD20 class and their patient counts., 73, Pass, EVNT_SUB_CLSS_NM,"CUSTOMER_MARKET_INSIGHTS"."DP_HCP",ACTV_TRT_PAT_CNT,EVNT_CLSS_NM,ANTI_CD20,TM_BCKT_TYP,QUARTERLY,TERR_ID,REGEXP_LIKE, Drug Class Level Insights</td>
+<td></td>
+<td>52</td>
+<td>testCases.ChatBot@4961f6af</td></tr>
+<tr>
+<td title='testCases.ChatBot.questionsValidation()'><b>questionsValidation</b><br>Test class: testCases.ChatBot<br>Parameters: How many patients had a rehab visit in Q1 2025?, 20, Pass, "PATIENT_MARKET_INSIGHTS"."DP_PATIENT",PAT_ID,REHABILIATION_CNT,TM_BCKT_TYP,QUARTERLY,TM_BCKT_ID, Patient Events  Hospitalization</td>
+<td></td>
+<td>52</td>
+<td>testCases.ChatBot@4961f6af</td></tr>
+<tr>
+<td title='testCases.ChatBot.questionsValidation()'><b>questionsValidation</b><br>Test class: testCases.ChatBot<br>Parameters: What percentage of GMG patients over 60 had at least one hospitalization last year?, 10, Pass, COUNT(DISTINCT "PAT_ID"), "PATIENT_MARKET_INSIGHTS"."DP_PATIENT", INDC_NM, GMG, PAT_AGE_NUM, 60, TM_BCKT_TYP, YEARLY, TM_BCKT_ID, TO_CHAR(DATEADD(YEAR, -1, DATE_TRUNC('YEAR', CURRENT_DATE)), 'YYYY'), HSPZ_CNT, Patient Age Based Insights</td>
+<td></td>
+<td>58</td>
+<td>testCases.ChatBot@4961f6af</td></tr>
+<tr>
+<td title='testCases.ChatBot.questionsValidation()'><b>questionsValidation</b><br>Test class: testCases.ChatBot<br>Parameters: What are the top 5 territories by new initiations?, 56, Pass, SELECT 
+    "TERR_NM", 
+    SUM("NAIVE_NEW_STRT_PAT_CNT"),
+    "CUSTOMER_MARKET_INSIGHTS"."DP_HCP",
+    "TM_BCKT_TYP" , 'QUARTERLY'
+    AND REGEXP_LIKE("TERR_ID", '.*(US0Z|US1N).*')
+GROUP BY 
+    "TERR_NM"
+,
+LIMIT 5;, Regional and Territory Insights</td>
+<td></td>
+<td>31</td>
+<td>testCases.ChatBot@4961f6af</td></tr>
+<tr>
+<td title='testCases.ChatBot.questionsValidation()'><b>questionsValidation</b><br>Test class: testCases.ChatBot<br>Parameters: Total active patients by product for last 12 months., 69, Pass, "EVNT_SUB_CLSS_NM", 
+COUNT(DISTINCT "PAT_ID"),
+"PATIENT_MARKET_INSIGHTS"."DP_PATIENT",
+ "ACTV_STAT_IND_FLAG", 1,
+ "TM_BCKT_TYP", 'MONTHLY',
+ "TM_BCKT_ID" , -1,
+GROUP BY ,
+ORDER BY 
+, Patient Initiations and Naive S</td>
+<td></td>
+<td>60</td>
+<td>testCases.ChatBot@4961f6af</td></tr>
+<tr>
+<td title='testCases.ChatBot.questionsValidation()'><b>questionsValidation</b><br>Test class: testCases.ChatBot<br>Parameters: How many new HCPs prescribed Ultomiris for the first time in 2024?, 96, Pass, "PMY_PHYN_ALEXION_ID", 
+"PHYN_NM","CUSTOMER_MARKET_INSIGHTS"."DP_HCP","EVNT_SUB_CLSS_NM" , 'ULTOMIRIS',
+"TM_BCKT_TYP" , 'YEARLY',
+"TM_BCKT_ID" , '2024',
+"NAIVE_NEW_STRT_ON_TRGT_DRUG_PAT_CNT", "CUSTOMER_MARKET_INSIGHTS"."DP_HCP" ,"PMY_PHYN_ALEXION_ID",
+"EVNT_SUB_CLSS_NM" ,'ULTOMIRIS',
+ "TM_BCKT_TYP" , 'YEARLY',
+"TM_BCKT_ID" , '2024',
+GROUP BY,, HCP Prescribing Behaviour</td>
+<td></td>
+<td>64</td>
+<td>testCases.ChatBot@4961f6af</td></tr>
+<tr>
+<td title='testCases.ChatBot.questionsValidation()'><b>questionsValidation</b><br>Test class: testCases.ChatBot<br>Parameters: How many active patients have GMG compared to NMOSD in last year?, 6, Pass, (DISTINCT "PAT_ID"), 
+    "INDC_NM", "PATIENT_MARKET_INSIGHTS"."DP_PATIENT",
+"ACTV_STAT_IND_FLAG" ,1,
+("INDC_NM"  'GMG' OR "INDC_NM"  'NMOSD'),
+ "TM_BCKT_TYP" , 'YEARLY',
+"TM_BCKT_ID", -1,
+GROUP BY 
+, Active Patients</td>
+<td></td>
+<td>57</td>
+<td>testCases.ChatBot@4961f6af</td></tr>
+<tr>
+<td title='testCases.ChatBot.questionsValidation()'><b>questionsValidation</b><br>Test class: testCases.ChatBot<br>Parameters: Compare Ultomiris prescribing in East vs West regions., 58, Pass, "RGN_RPT_NM" , 
+DISTINCT "PMY_PHYN_ALEXION_ID",
+"CUSTOMER_MARKET_INSIGHTS"."DP_HCP",
+"TM_BCKT_TYP" , 'QUARTERLY' ,
+ "EVNT_SUB_CLSS_NM" , 'ULTOMIRIS',
+"RGN_RPT_NM", 'East%',  "RGN_RPT_NM" , 'West%',
+GROUP BY 
+ORDER BY 
+, Regional and Territory Insights</td>
+<td></td>
+<td>60</td>
+<td>testCases.ChatBot@4961f6af</td></tr>
+<tr>
+<td title='testCases.ChatBot.questionsValidation()'><b>questionsValidation</b><br>Test class: testCases.ChatBot<br>Parameters: How many patients are in the 18-34 age group?, 45, Pass, "PAT_ID", "PATIENT_MARKET_INSIGHTS"."DP_PATIENT", WHERE, "PAT_AGE_NUM", 18, 34, "TM_BCKT_TYP" = 'QUARTERLY', Patient Demographics</td>
+<td></td>
+<td>74</td>
+<td>testCases.ChatBot@4961f6af</td></tr>
+<tr>
+<td title='testCases.ChatBot.questionsValidation()'><b>questionsValidation</b><br>Test class: testCases.ChatBot<br>Parameters: How many patients received Ultomiris within 14 days of being diagnosed?, 39, Pass, COUNT(DISTINCT "PAT_ID"), "PATIENT_MARKET_INSIGHTS"."DP_PATIENT", "EVNT_SUB_CLSS_NM", ULTOMIRIS, TM_FROM_DGN_TO_FRST_TRMT, TM_BCKT_TYP, QUARTERLY, Diagnosis to Therapy Timelines</td>
+<td></td>
+<td>60</td>
+<td>testCases.ChatBot@4961f6af</td></tr>
+<tr>
+<td title='testCases.ChatBot.questionsValidation()'><b>questionsValidation</b><br>Test class: testCases.ChatBot<br>Parameters: Which age group has highest naive starts?, 48, Pass, "PAT_AGE_NUM", "PAT_ID", "PATIENT_MARKET_INSIGHTS"."DP_PATIENT", 
+WHERE, "TM_BCKT_TYP" = 'QUARTERLY', "NAIVE_NEW_PAT_STRT_IND_FLAG", Patient Demographics</td>
+<td></td>
+<td>54</td>
+<td>testCases.ChatBot@4961f6af</td></tr>
+<tr>
+<td title='testCases.ChatBot.questionsValidation()'><b>questionsValidation</b><br>Test class: testCases.ChatBot<br>Parameters: What is the quarterly growth rate for Ultomiris usage for 2024?, 124, Pass, "CUSTOMER_MARKET_INSIGHTS"."DP_HCP",NAIVE_NEW_STRT_ON_TRGT_DRUG_PAT_CNT,EVNT_SUB_CLSS_NM,ULTOMIRIS,TM_BCKT_TYP,QUARTERLY,TM_BCKT_ID,TERR_ID,REGEXP_LIKE, Product Level Treatment </td>
+<td></td>
+<td>56</td>
+<td>testCases.ChatBot@4961f6af</td></tr>
+<tr>
+<td title='testCases.ChatBot.questionsValidation()'><b>questionsValidation</b><br>Test class: testCases.ChatBot<br>Parameters: What is the count of active patients?, 4, Pass, COUNT(DISTINCT "PAT_ID"),
+"PATIENT_MARKET_INSIGHTS"."DP_PATIENT", 
+ "ACTV_STAT_IND_FLAG", 1
+"TM_BCKT_TYP" , 'QUARTERLY', 
+"TM_BCKT_ID", -1, Active Patients</td>
+<td></td>
+<td>52</td>
+<td>testCases.ChatBot@4961f6af</td></tr>
+<tr>
+<td title='testCases.ChatBot.questionsValidation()'><b>questionsValidation</b><br>Test class: testCases.ChatBot<br>Parameters: List patients who started therapy on the same day as diagnosis., 35, Pass, PAT, TM_FROM_DGN_TO_FRST_TRMT, 0, TM_BCKT_TYP, QUARTERLY, Diagnosis to Therapy Timelines</td>
+<td></td>
+<td>56</td>
+<td>testCases.ChatBot@4961f6af</td></tr>
+<tr>
+<td title='testCases.ChatBot.questionsValidation()'><b>questionsValidation</b><br>Test class: testCases.ChatBot<br>Parameters: What is the number of GMG patients who restarted therapy in Q4 2024?, 110, Pass, COUNT(DISTINCT "PAT_ID") ,
+    "TM_BCKT_ID" ,    "PATIENT_MARKET_INSIGHTS"."DP_PATIENT",
+"RESTRT_IND_FLAG" , 1,
+"INDC_NM" ,'GMG',
+"TM_BCKT_TYP", 'QUARTERLY', '20241001', Switch and Restart Patients</td>
+<td></td>
+<td>56</td>
+<td>testCases.ChatBot@4961f6af</td></tr>
+</table><p>
+<table width='100%' border='1' class='invocation-skipped'>
+<tr><td colspan='4' align='center'><b>SKIPPED TESTS</b></td></tr>
+<tr><td><b>Test method</b></td>
+<td><b>Attribute(s)</b></td>
+<td width="30%"><b>Exception</b></td>
+<td width="10%"><b>Time (seconds)</b></td>
+<td><b>Instance</b></td>
+</tr>
+<tr>
+<td title='testCases.ChatBot.questionsValidation()'><b>questionsValidation</b><br>Test class: testCases.ChatBot<br>Parameters: Which age group has the highest number of new initiations for Ultomiris?, 9, Pass, PAT_AGE, COUNT, "PATIENT_MARKET_INSIGHTS"."DP_PATIENT", "NAIVE_NEW_PAT_STRT_ON_DRUG_IND_FLAG", EVNT_SUB_CLSS_NM, ULTOMIRIS, TM_BCKT_TYP, QUARTERLY, Patient Age Based Insights</td>
+<td><div><pre>org.testng.SkipException: Skipping question due to exception
+	at testCases.ChatBot.questionsValidation(ChatBot.java:110)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+... Removed 15 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace673249475", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace673249475'><pre>org.testng.SkipException: Skipping question due to exception
+	at testCases.ChatBot.questionsValidation(ChatBot.java:110)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:463)
+	at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:64)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+</pre></div></td>
+<td>29</td>
+<td>testCases.ChatBot@4961f6af</td></tr>
+<tr>
+<td title='testCases.ChatBot.questionsValidation()'><b>questionsValidation</b><br>Test class: testCases.ChatBot<br>Parameters: How many gMG patients had at least one hospital stay in 2024?, 18, Pass, INDC_NM,"PATIENT_MARKET_INSIGHTS"."DP_PATIENT",PAT_ID,HSPZ_CNT,TM_BCKT_TYP,YEARLY,TM_BCKT_ID,2024, Patient Events  Hospitalization</td>
+<td><div><pre>org.testng.SkipException: Skipping question due to exception
+	at testCases.ChatBot.questionsValidation(ChatBot.java:110)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+... Removed 15 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace996097578", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace996097578'><pre>org.testng.SkipException: Skipping question due to exception
+	at testCases.ChatBot.questionsValidation(ChatBot.java:110)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:463)
+	at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:64)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+</pre></div></td>
+<td>28</td>
+<td>testCases.ChatBot@4961f6af</td></tr>
+<tr>
+<td title='testCases.ChatBot.questionsValidation()'><b>questionsValidation</b><br>Test class: testCases.ChatBot<br>Parameters: Which HCP specialties prescribe Ultomiris most frequently?, 113, Pass, "PHYN_ALEXION_SPCL",COUNT(DISTINCT "PMY_PHYN_ALEXION_ID"),"CUSTOMER_MARKET_INSIGHTS"."DP_HCP","EVNT_SUB_CLSS_NM",ULTOMIRIS,"TM_BCKT_TYP",QUARTERLY,REGEXP_LIKE,"PHYN_ALEXION_SPCL", Speciality Based Prescribing </td>
+<td><div><pre>org.testng.SkipException: Skipping question due to exception
+	at testCases.ChatBot.questionsValidation(ChatBot.java:110)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+... Removed 15 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace380910204", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace380910204'><pre>org.testng.SkipException: Skipping question due to exception
+	at testCases.ChatBot.questionsValidation(ChatBot.java:110)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:463)
+	at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:64)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+</pre></div></td>
+<td>28</td>
+<td>testCases.ChatBot@4961f6af</td></tr>
+<tr>
+<td title='testCases.ChatBot.questionsValidation()'><b>questionsValidation</b><br>Test class: testCases.ChatBot<br>Parameters: How many patients switched from branded therapies to generics in GMG?, 106, Pass, , Switch and Restart Patients</td>
+<td><div><pre>org.testng.SkipException: Skipping question due to exception
+	at testCases.ChatBot.questionsValidation(ChatBot.java:110)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+... Removed 15 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace432070041", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace432070041'><pre>org.testng.SkipException: Skipping question due to exception
+	at testCases.ChatBot.questionsValidation(ChatBot.java:110)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:463)
+	at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:64)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+</pre></div></td>
+<td>77</td>
+<td>testCases.ChatBot@4961f6af</td></tr>
+<tr>
+<td title='testCases.ChatBot.questionsValidation()'><b>questionsValidation</b><br>Test class: testCases.ChatBot<br>Parameters: How many patients are currently active under physician Kavita Grover?, 1, Pass, COUNT(DISTINCT "PAT_ID"),    "PATIENT_MARKET_INSIGHTS"."DP_PATIENT"
+"ACTV_STAT_IND_FLAG" , 1,
+    AND "PMY_PHYN_ALEXION_ID" Kavita Grover,
+ "TM_BCKT_TYP" , 'QUARTERLY',
+ "TM_BCKT_ID", -1 , Active Patients</td>
+<td><div><pre>org.testng.SkipException: Skipping question due to exception
+	at testCases.ChatBot.questionsValidation(ChatBot.java:110)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+... Removed 15 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace1179849080", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace1179849080'><pre>org.testng.SkipException: Skipping question due to exception
+	at testCases.ChatBot.questionsValidation(ChatBot.java:110)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:463)
+	at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:64)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+</pre></div></td>
+<td>28</td>
+<td>testCases.ChatBot@4961f6af</td></tr>
+</table><p>
+</body>
+</html>

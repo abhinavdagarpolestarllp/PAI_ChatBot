@@ -1,0 +1,630 @@
+<html>
+<head>
+<title>TestNG:  Run1</title>
+<link href="../testng.css" rel="stylesheet" type="text/css" />
+<link href="../my-testng.css" rel="stylesheet" type="text/css" />
+
+<style type="text/css">
+.log { display: none;} 
+.stack-trace { display: none;} 
+</style>
+<script type="text/javascript">
+<!--
+function flip(e) {
+  current = e.style.display;
+  if (current == 'block') {
+    e.style.display = 'none';
+    return 0;
+  }
+  else {
+    e.style.display = 'block';
+    return 1;
+  }
+}
+
+function toggleBox(szDivId, elem, msg1, msg2)
+{
+  var res = -1;  if (document.getElementById) {
+    res = flip(document.getElementById(szDivId));
+  }
+  else if (document.all) {
+    // this is the way old msie versions work
+    res = flip(document.all[szDivId]);
+  }
+  if(elem) {
+    if(res == 0) elem.innerHTML = msg1; else elem.innerHTML = msg2;
+  }
+
+}
+
+function toggleAllBoxes() {
+  if (document.getElementsByTagName) {
+    d = document.getElementsByTagName('div');
+    for (i = 0; i < d.length; i++) {
+      if (d[i].className == 'log') {
+        flip(d[i]);
+      }
+    }
+  }
+}
+
+// -->
+</script>
+
+</head>
+<body>
+<h2 align='center'>Run1</h2><table border='1' align="center">
+<tr>
+<td>Tests passed/Failed/Skipped:</td><td>55/1/1</td>
+</tr><tr>
+<td>Started on:</td><td>Thu Aug 07 11:24:06 IST 2025</td>
+</tr>
+<tr><td>Total time:</td><td>3728 seconds (3728780 ms)</td>
+</tr><tr>
+<td>Included groups:</td><td></td>
+</tr><tr>
+<td>Excluded groups:</td><td></td>
+</tr>
+</table><p/>
+<small><i>(Hover the method name to see the test class name)</i></small><p/>
+<table width='100%' border='1' class='invocation-failed'>
+<tr><td colspan='4' align='center'><b>FAILED TESTS</b></td></tr>
+<tr><td><b>Test method</b></td>
+<td><b>Attribute(s)</b></td>
+<td width="30%"><b>Exception</b></td>
+<td width="10%"><b>Time (seconds)</b></td>
+<td><b>Instance</b></td>
+</tr>
+<tr>
+<td title='testCases.ChatBot.questionsValidation()'><b>questionsValidation</b><br>Test class: testCases.ChatBot<br>Parameters: Which new HCP prescriber had the highest number of scripts in their first quarter?, 27, Pass, "PHYN_NM",
+"TERR_NM",      SUM(h."NAIVE_NEW_STRT_ON_TRGT_DRUG_PAT_CNT"),
+"CUSTOMER_MARKET_INSIGHTS"."DP_HCP", "TM_BCKT_TYP" , 'QUARTERLY',
+GROUP BY,
+ORDER BY,
+LIMIT 1, C, </td>
+<td><div><pre>org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {&quot;method&quot;:&quot;xpath&quot;,&quot;selector&quot;:&quot;//div[@class=&apos;chat-right&apos;]/button&quot;}
+  (Session info: chrome=138.0.7204.184)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: &apos;4.33.0&apos;, revision: &apos;2c6aaad03a&apos;
+System info: os.name: &apos;Windows 10&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21.0.7&apos;
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [fabe12903361f407fa09f55a0ae70c3b, findElement {value=//div[@class=&apos;chat-right&apos;]/button, using=xpath}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 138.0.7204.184, chrome: {chromedriverVersion: 138.0.7204.183 (e90faf484dd...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:9222}, pageLoadStrategy: normal, platformName: any, proxy: Proxy(), se:cdp: ws://localhost:9222/devtool..., se:cdpVersion: 138.0.7204.184, setWindowRect: false, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: fabe12903361f407fa09f55a0ae70c3b
+	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:215)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:544)
+	at org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(ElementLocation.java:165)
+	at org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:59)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:367)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:361)
+	at org.openqa.selenium.support.pagefactory.DefaultElementLocator.findElement(DefaultElementLocator.java:68)
+	at org.openqa.selenium.support.pagefactory.internal.LocatingElementHandler.invoke(LocatingElementHandler.java:38)
+	at jdk.proxy2/jdk.proxy2.$Proxy15.click(Unknown Source)
+	at pageObjects.SharpInsightsTemporary.expandChat(SharpInsightsTemporary.java:53)
+	at testCases.ChatBot.questionsValidation(ChatBot.java:135)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+... Removed 18 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace1122763050", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace1122763050'><pre>org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {&quot;method&quot;:&quot;xpath&quot;,&quot;selector&quot;:&quot;//div[@class=&apos;chat-right&apos;]/button&quot;}
+  (Session info: chrome=138.0.7204.184)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: &apos;4.33.0&apos;, revision: &apos;2c6aaad03a&apos;
+System info: os.name: &apos;Windows 10&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21.0.7&apos;
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [fabe12903361f407fa09f55a0ae70c3b, findElement {value=//div[@class=&apos;chat-right&apos;]/button, using=xpath}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 138.0.7204.184, chrome: {chromedriverVersion: 138.0.7204.183 (e90faf484dd...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:9222}, pageLoadStrategy: normal, platformName: any, proxy: Proxy(), se:cdp: ws://localhost:9222/devtool..., se:cdpVersion: 138.0.7204.184, setWindowRect: false, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: fabe12903361f407fa09f55a0ae70c3b
+	at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
+	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)
+	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:486)
+	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:215)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:544)
+	at org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(ElementLocation.java:165)
+	at org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:59)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:367)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:361)
+	at org.openqa.selenium.support.pagefactory.DefaultElementLocator.findElement(DefaultElementLocator.java:68)
+	at org.openqa.selenium.support.pagefactory.internal.LocatingElementHandler.invoke(LocatingElementHandler.java:38)
+	at jdk.proxy2/jdk.proxy2.$Proxy15.click(Unknown Source)
+	at pageObjects.SharpInsightsTemporary.expandChat(SharpInsightsTemporary.java:53)
+	at testCases.ChatBot.questionsValidation(ChatBot.java:135)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:463)
+	at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:64)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+</pre></div></td>
+<td>120</td>
+<td>testCases.ChatBot@7a8c8dcf</td></tr>
+</table><p>
+<table width='100%' border='1' class='invocation-passed'>
+<tr><td colspan='4' align='center'><b>PASSED TESTS</b></td></tr>
+<tr><td><b>Test method</b></td>
+<td><b>Attribute(s)</b></td>
+<td width="30%"><b>Exception</b></td>
+<td width="10%"><b>Time (seconds)</b></td>
+<td><b>Instance</b></td>
+</tr>
+<tr>
+<td title='testCases.ChatBot.questionsValidation()'><b>questionsValidation</b><br>Test class: testCases.ChatBot<br>Parameters: Which specialties are prescribing Ultomiris, and how does prescribing volume compare across specialties?, 18, Pass, "PHYN_ALEXION_SPCL",   SUM("NAIVE_NEW_STRT_ON_TRGT_DRUG_PAT_CNT"),    "CUSTOMER_MARKET_INSIGHTS"."DP_HCP",
+"EVNT_SUB_CLSS_NM" , 'ULTOMIRIS',
+"TM_BCKT_TYP" , 'QUARTERLY',
+GROUP BY, 
+ORDER BY 
+, C, </td>
+<td></td>
+<td>83</td>
+<td>testCases.ChatBot@7a8c8dcf</td></tr>
+<tr>
+<td title='testCases.ChatBot.questionsValidation()'><b>questionsValidation</b><br>Test class: testCases.ChatBot<br>Parameters: What are the top 3 HCP specialties by Ultomiris usage?, 42, Pass, SELECT ,
+    "PHYN_ALEXION_SPCL",
+    SUM("ACTV_TRT_PAT_CNT"),
+    "CUSTOMER_MARKET_INSIGHTS"."DP_HCP"
+,
+    "EVNT_SUB_CLSS_NM" , 'ULTOMIRIS',
+    AND "TM_BCKT_TYP" , 'QUARTERLY',
+    AND REGEXP_LIKE("TERR_ID", '.*(US0Z|US1N).*'),
+GROUP BY 
+    "PHYN_ALEXION_SPCL"
+,LIMIT 3;, C, </td>
+<td></td>
+<td>65</td>
+<td>testCases.ChatBot@7a8c8dcf</td></tr>
+<tr>
+<td title='testCases.ChatBot.questionsValidation()'><b>questionsValidation</b><br>Test class: testCases.ChatBot<br>Parameters: Rank the top 15 prescribers by total naive starts across all indications., 20, Pass, "PHYN_NM","CUSTOMER_MARKET_INSIGHTS"."DP_HCP","TM_BCKT_TYP", 'QUARTERLY',
+GROUP BY,ORDER BY,15, C, </td>
+<td></td>
+<td>72</td>
+<td>testCases.ChatBot@7a8c8dcf</td></tr>
+<tr>
+<td title='testCases.ChatBot.questionsValidation()'><b>questionsValidation</b><br>Test class: testCases.ChatBot<br>Parameters: Compare GMG prescriptions across HCP specialties., 40, Pass, "PHYN_ALEXION_SPCL",COUNT(DISTINCT "PMY_PHYN_ALEXION_ID"),"CUSTOMER_MARKET_INSIGHTS"."DP_HCP","INDC_NM",'GMG',"TM_BCKT_TYP", 'QUARTERLY',REGEXP_LIKE, C, </td>
+<td></td>
+<td>67</td>
+<td>testCases.ChatBot@7a8c8dcf</td></tr>
+<tr>
+<td title='testCases.ChatBot.questionsValidation()'><b>questionsValidation</b><br>Test class: testCases.ChatBot<br>Parameters: What is the count of restarting patients by Indication, Event Sub Class and Time Bucket for Q3 2024, 32, Pass, "INDC_NM",
+"EVNT_SUB_CLSS_NM",
+"TM_BCKT_TYP",
+"TM_BCKT_ID",
+DISTINCT "PAT_ID") ,
+"PATIENT_MARKET_INSIGHTS"."DP_PATIENT",
+"RESTRT_IND_FLAG",1,
+"TM_BCKT_TYP" ,'QUARTERLY',
+"TM_BCKT_ID",  '20240701',
+GROUP BY ,
+ORDER BY 
+, C, </td>
+<td></td>
+<td>71</td>
+<td>testCases.ChatBot@7a8c8dcf</td></tr>
+<tr>
+<td title='testCases.ChatBot.questionsValidation()'><b>questionsValidation</b><br>Test class: testCases.ChatBot<br>Parameters: Calculate switch from one branded product to another by time bucket., 30, Pass, , C, </td>
+<td></td>
+<td>69</td>
+<td>testCases.ChatBot@7a8c8dcf</td></tr>
+<tr>
+<td title='testCases.ChatBot.questionsValidation()'><b>questionsValidation</b><br>Test class: testCases.ChatBot<br>Parameters: Which drug class has the highest discontinuation rate?, 2, Pass, EVNT_CLSS_NM,"PATIENT_MARKET_INSIGHTS"."DP_PATIENT",DCONN_IND_FLAG,TM_BCKT_TYP,QUARTERLY, C, </td>
+<td></td>
+<td>54</td>
+<td>testCases.ChatBot@7a8c8dcf</td></tr>
+<tr>
+<td title='testCases.ChatBot.questionsValidation()'><b>questionsValidation</b><br>Test class: testCases.ChatBot<br>Parameters: How many patients had therapy restarts in 2023 by quarter?, 34, Pass, (DISTINCT "PAT_ID") ,
+    "TM_BCKT_ID" ,
+    "PATIENT_MARKET_INSIGHTS"."DP_PATIENT",
+"RESTRT_IND_FLAG" , 1,
+"TM_BCKT_TYP",'QUARTERLY',
+ "TM_BCKT_ID", '2023%',
+GROUP BY ,
+ORDER BY 
+, C, </td>
+<td></td>
+<td>58</td>
+<td>testCases.ChatBot@7a8c8dcf</td></tr>
+<tr>
+<td title='testCases.ChatBot.questionsValidation()'><b>questionsValidation</b><br>Test class: testCases.ChatBot<br>Parameters: List drug classes used for GMG patients., 8, Pass, EVNT_CLSS_NM,"CUSTOMER_MARKET_INSIGHTS"."DP_HCP",ACTV_TRT_PAT_CNT,INDC_NM,GMG,TM_BCKT_TYP,QUARTERLY,TERR_ID,REGEXP_LIKE, C, </td>
+<td></td>
+<td>55</td>
+<td>testCases.ChatBot@7a8c8dcf</td></tr>
+<tr>
+<td title='testCases.ChatBot.questionsValidation()'><b>questionsValidation</b><br>Test class: testCases.ChatBot<br>Parameters: Which indication has more active patients aged 60+?, 14, Pass, INDC_NM, COUNT(DISTINCT "PAT_ID"), "PATIENT_MARKET_INSIGHTS"."DP_PATIENT", , TM_BCKT_TYP, QUARTERLY, TM_BCKT_ID, TO_CHAR(DATEADD(QUARTER, -1, DATE_TRUNC('QUARTER', CURRENT_DATE)), 'YYYYMMDD'), ACTV_STAT_IND_FLAG, PAT_AGE_NUM, 60, C, </td>
+<td></td>
+<td>62</td>
+<td>testCases.ChatBot@7a8c8dcf</td></tr>
+<tr>
+<td title='testCases.ChatBot.calidateChatBot()'><b>calidateChatBot</b><br>Test class: testCases.ChatBot</td>
+<td></td>
+<td>5</td>
+<td>testCases.ChatBot@7a8c8dcf</td></tr>
+<tr>
+<td title='testCases.ChatBot.questionsValidation()'><b>questionsValidation</b><br>Test class: testCases.ChatBot<br>Parameters: What’s the prescribing volume by territory for top 10 HCPs?, 26, Pass, , C, </td>
+<td></td>
+<td>49</td>
+<td>testCases.ChatBot@7a8c8dcf</td></tr>
+<tr>
+<td title='testCases.ChatBot.questionsValidation()'><b>questionsValidation</b><br>Test class: testCases.ChatBot<br>Parameters: What is the total script count for Ultomiris in 2024?, 48, Pass, "CUSTOMER_MARKET_INSIGHTS"."DP_HCP",NAIVE_NEW_STRT_ON_TRGT_DRUG_PAT_CNT,EVNT_SUB_CLSS_NM,ULTOMIRIS,TM_BCKT_TYP,YEARLY,TM_BCKT_ID,2024,TERR_ID,REGEXP_LIKE, C, </td>
+<td></td>
+<td>39</td>
+<td>testCases.ChatBot@7a8c8dcf</td></tr>
+<tr>
+<td title='testCases.ChatBot.questionsValidation()'><b>questionsValidation</b><br>Test class: testCases.ChatBot<br>Parameters: What is the quarterly growth rate for Ultomiris usage for 2024?, 49, Pass, "CUSTOMER_MARKET_INSIGHTS"."DP_HCP",NAIVE_NEW_STRT_ON_TRGT_DRUG_PAT_CNT,EVNT_SUB_CLSS_NM,ULTOMIRIS,TM_BCKT_TYP,QUARTERLY,TM_BCKT_ID,TERR_ID,REGEXP_LIKE, C, </td>
+<td></td>
+<td>51</td>
+<td>testCases.ChatBot@7a8c8dcf</td></tr>
+<tr>
+<td title='testCases.ChatBot.questionsValidation()'><b>questionsValidation</b><br>Test class: testCases.ChatBot<br>Parameters: Show prescription counts by product over the last year., 50, Pass, EVNT_SUB_CLSS_NM,"CUSTOMER_MARKET_INSIGHTS"."DP_HCP",NAIVE_NEW_STRT_ON_TRGT_DRUG_PAT_CNT,TM_BCKT_TYP,YEARLY,TM_BCKT_ID,TERR_ID,REGEXP_LIKE, C, </td>
+<td></td>
+<td>41</td>
+<td>testCases.ChatBot@7a8c8dcf</td></tr>
+<tr>
+<td title='testCases.ChatBot.questionsValidation()'><b>questionsValidation</b><br>Test class: testCases.ChatBot<br>Parameters: Compare restart rates between Ultomiris and Soliris., 52, Pass, EVNT_SUB_CLSS_NM,"PATIENT_MARKET_INSIGHTS"."DP_PATIENT",PAT_ID,RESTRT_IND_FLAG,TM_BCKT_TYP,QUARTERLY, C, </td>
+<td></td>
+<td>68</td>
+<td>testCases.ChatBot@7a8c8dcf</td></tr>
+<tr>
+<td title='testCases.ChatBot.questionsValidation()'><b>questionsValidation</b><br>Test class: testCases.ChatBot<br>Parameters: Show naive starts by Physician specialty in Q1 2025., 43, Pass, SELECT 
+    "PHYN_ALEXION_SPCL",
+    SUM("NAIVE_NEW_STRT_PAT_CNT"),
+    "CUSTOMER_MARKET_INSIGHTS"."DP_HCP"
+,
+    "TM_BCKT_TYP" , 'QUARTERLY' ,
+     "TM_BCKT_ID" = TO_CHAR(DATE_TRUNC('QUARTER', TO_DATE('2025-01-01', 'YYYY-MM-DD')), 'YYYYMMDD'),
+    AND REGEXP_LIKE("TERR_ID", '.*(US0Z|US1N).*')
+GROUP BY 
+    "PHYN_ALEXION_SPCL"
+, C, </td>
+<td></td>
+<td>68</td>
+<td>testCases.ChatBot@7a8c8dcf</td></tr>
+<tr>
+<td title='testCases.ChatBot.questionsValidation()'><b>questionsValidation</b><br>Test class: testCases.ChatBot<br>Parameters: How many patients restarted Ultomiris after discontinuation in Q3 2024?, 33, Pass, (DISTINCT "PAT_ID") ,  "PATIENT_MARKET_INSIGHTS"."DP_PATIENT",
+"RESTRT_IND_FLAG", 1,
+"DCONN_IND_FLAG",1,
+"EVNT_SUB_CLSS_NM" , 'ULTOMIRIS',
+"TM_BCKT_TYP" , 'QUARTERLY',
+ "TM_BCKT_ID" , '20240701', C, </td>
+<td></td>
+<td>62</td>
+<td>testCases.ChatBot@7a8c8dcf</td></tr>
+<tr>
+<td title='testCases.ChatBot.questionsValidation()'><b>questionsValidation</b><br>Test class: testCases.ChatBot<br>Parameters: What’s the average Dx-to-Tx gap for GMG vs NMOSD?, 15, Pass, INDC_NM, AVG, TM_FROM_DGN_TO_FRST_TRMT, "PATIENT_MARKET_INSIGHTS"."DP_PATIENT", TM_BCKT_TYP, QUARTERLY, GMG, NMOSD, C, </td>
+<td></td>
+<td>64</td>
+<td>testCases.ChatBot@7a8c8dcf</td></tr>
+<tr>
+<td title='testCases.ChatBot.questionsValidation()'><b>questionsValidation</b><br>Test class: testCases.ChatBot<br>Parameters: Which products had the most naive patient starts in 2024?, 53, Pass, EVNT_SUB_CLSS_NM,"PATIENT_MARKET_INSIGHTS"."DP_PATIENT",PAT_ID,NAIVE_NEW_PAT_STRT_IND_FLAG,TM_BCKT_TYP,YEARLY,TM_BCKT_ID,2024, C, </td>
+<td></td>
+<td>76</td>
+<td>testCases.ChatBot@7a8c8dcf</td></tr>
+<tr>
+<td title='testCases.ChatBot.questionsValidation()'><b>questionsValidation</b><br>Test class: testCases.ChatBot<br>Parameters: What is the distribution of script count by HCP specialization?, 25, Pass, , C, </td>
+<td></td>
+<td>43</td>
+<td>testCases.ChatBot@7a8c8dcf</td></tr>
+<tr>
+<td title='testCases.ChatBot.questionsValidation()'><b>questionsValidation</b><br>Test class: testCases.ChatBot<br>Parameters: Which HCP specialties had zero Ultomiris prescriptions in Q4 2024?, 45, Pass, "PHYN_ALEXION_SPCL","CUSTOMER_MARKET_INSIGHTS"."DP_HCP","EVNT_SUB_CLSS_NM",'ULTOMIRIS',"TM_BCKT_TYP",'QUARTERLY',"TM_BCKT_ID",20241001,0,REGEXP_LIKE, C, </td>
+<td></td>
+<td>45</td>
+<td>testCases.ChatBot@7a8c8dcf</td></tr>
+<tr>
+<td title='testCases.ChatBot.questionsValidation()'><b>questionsValidation</b><br>Test class: testCases.ChatBot<br>Parameters: Which class had highest new initiations in Q2 2024?, 3, Pass, EVNT_CLSS_NM,"PATIENT_MARKET_INSIGHTS"."DP_PATIENT",NAIVE_NEW_PAT_STRT_ON_DCLS_IND_FLAG,TM_BCKT_TYP,QUARTERLY,TM_BCKT_ID, C, </td>
+<td></td>
+<td>51</td>
+<td>testCases.ChatBot@7a8c8dcf</td></tr>
+<tr>
+<td title='testCases.ChatBot.questionsValidation()'><b>questionsValidation</b><br>Test class: testCases.ChatBot<br>Parameters: Which product had highest prescriptions in 2024?, 54, Pass, EVNT_SUB_CLSS_NM,"CUSTOMER_MARKET_INSIGHTS"."DP_HCP",ACTV_TRT_PAT_CNT,TM_BCKT_TYP,YEARLY,TM_BCKT_ID,2024,TERR_ID,REGEXP_LIKE, C, </td>
+<td></td>
+<td>68</td>
+<td>testCases.ChatBot@7a8c8dcf</td></tr>
+<tr>
+<td title='testCases.ChatBot.questionsValidation()'><b>questionsValidation</b><br>Test class: testCases.ChatBot<br>Parameters: Which HCP specialties prescribe Ultomiris most frequently?, 38, Pass, "PHYN_ALEXION_SPCL",COUNT(DISTINCT "PMY_PHYN_ALEXION_ID"),"CUSTOMER_MARKET_INSIGHTS"."DP_HCP","EVNT_SUB_CLSS_NM",ULTOMIRIS,"TM_BCKT_TYP",QUARTERLY,REGEXP_LIKE,"PHYN_ALEXION_SPCL", C, </td>
+<td></td>
+<td>63</td>
+<td>testCases.ChatBot@7a8c8dcf</td></tr>
+<tr>
+<td title='testCases.ChatBot.questionsValidation()'><b>questionsValidation</b><br>Test class: testCases.ChatBot<br>Parameters: Give breakdown of restart patients by product in Q2 2024., 37, Pass, "EVNT_SUB_CLSS_NM",
+DISTINCT, "PAT_ID",
+"PATIENT_MARKET_INSIGHTS"."DP_PATIENT",
+"TM_BCKT_TYP" , 'QUARTERLY',
+"TM_BCKT_ID" , '20240401',
+"RESTRT_IND_FLAG" , 1,
+GROUP BY ,
+ORDER BY, C, </td>
+<td></td>
+<td>65</td>
+<td>testCases.ChatBot@7a8c8dcf</td></tr>
+<tr>
+<td title='testCases.ChatBot.questionsValidation()'><b>questionsValidation</b><br>Test class: testCases.ChatBot<br>Parameters: Which HCPs are starting new (treatment-naïve) patients on Ultomiris in Q4 2024?, 19, Pass, "PHYN_NM",  SUM("NAIVE_NEW_STRT_ON_TRGT_DRUG_PAT_CNT"),
+"CUSTOMER_MARKET_INSIGHTS"."DP_HCP"
+"EVNT_SUB_CLSS_NM" , 'ULTOMIRIS'
+"TM_BCKT_TYP" , 'QUARTERLY'
+"TM_BCKT_ID" , '20241001'
+GROUP BY,
+ORDER BY,
+DESC, C, </td>
+<td></td>
+<td>77</td>
+<td>testCases.ChatBot@7a8c8dcf</td></tr>
+<tr>
+<td title='testCases.ChatBot.questionsValidation()'><b>questionsValidation</b><br>Test class: testCases.ChatBot<br>Parameters: Which indication has a higher therapy restart rate?, 11, Pass, INDC_NM, RESTRT_IND_FLAG, "PATIENT_MARKET_INSIGHTS"."DP_PATIENT", , TM_BCKT_TYP, QUARTERLY, C, </td>
+<td></td>
+<td>57</td>
+<td>testCases.ChatBot@7a8c8dcf</td></tr>
+<tr>
+<td title='testCases.ChatBot.questionsValidation()'><b>questionsValidation</b><br>Test class: testCases.ChatBot<br>Parameters: Compare compliance rates between GMG and NMOSD patients., 13, Pass, INDC_NM, COMPLIANT_IND_FLAG, "PATIENT_MARKET_INSIGHTS"."DP_PATIENT", TM_BCKT_TYP, QUARTERLY, GMG, NMOSD, C, </td>
+<td></td>
+<td>63</td>
+<td>testCases.ChatBot@7a8c8dcf</td></tr>
+<tr>
+<td title='testCases.ChatBot.questionsValidation()'><b>questionsValidation</b><br>Test class: testCases.ChatBot<br>Parameters: Which HCPs have the highest new patient initiations?, 17, Pass, "PHYN_NM", 
+SUM("NAIVE_NEW_STRT_PAT_CNT"),
+"CUSTOMER_MARKET_INSIGHTS"."DP_HCP",
+"TM_BCKT_TYP" , 'QUARTERLY',
+GROUP BY, 
+ORDER BY 
+, C, </td>
+<td></td>
+<td>71</td>
+<td>testCases.ChatBot@7a8c8dcf</td></tr>
+<tr>
+<td title='testCases.ChatBot.questionsValidation()'><b>questionsValidation</b><br>Test class: testCases.ChatBot<br>Parameters: Show ER visit counts by month for GMG vs NMOSD., 12, Pass, INDC_NM, TM_BCKT_ID, ER_VST_CNT, , "PATIENT_MARKET_INSIGHTS"."DP_PATIENT", TM_BCKT_TYP, MONTHLY, GMG, NMOSD, C, </td>
+<td></td>
+<td>80</td>
+<td>testCases.ChatBot@7a8c8dcf</td></tr>
+<tr>
+<td title='testCases.ChatBot.questionsValidation()'><b>questionsValidation</b><br>Test class: testCases.ChatBot<br>Parameters: Track quarter-wise usage of each drug class for 2022., 6, Pass, EVNT_CLSS_NM,"PATIENT_MARKET_INSIGHTS"."DP_PATIENT",PAT_ID,TM_BCKT_TYP,QUARTERLY,TM_BCKT_ID, C, </td>
+<td></td>
+<td>60</td>
+<td>testCases.ChatBot@7a8c8dcf</td></tr>
+<tr>
+<td title='testCases.ChatBot.questionsValidation()'><b>questionsValidation</b><br>Test class: testCases.ChatBot<br>Parameters: Which drug class is most commonly prescribed for NMOSD?, 7, Pass, EVNT_CLSS_NM,"CUSTOMER_MARKET_INSIGHTS"."DP_HCP",ACTV_TRT_PAT_CNT,INDC_NM,NMOSD,TM_BCKT_TYP,QUARTERLY,TERR_ID,REGEXP_LIKE, C, </td>
+<td></td>
+<td>54</td>
+<td>testCases.ChatBot@7a8c8dcf</td></tr>
+<tr>
+<td title='testCases.ChatBot.questionsValidation()'><b>questionsValidation</b><br>Test class: testCases.ChatBot<br>Parameters: List the top 20 Ultomiris prescribers along with their total prescription numbers, 22, Pass, "PHYN_NM", 
+SUM("NAIVE_NEW_STRT_ON_TRGT_DRUG_PAT_CN"),
+"CUSTOMER_MARKET_INSIGHTS"."DP_HCP",     "EVNT_SUB_CLSS_NM" , 'ULTOMIRIS',
+"TM_BCKT_TYP" , 'QUARTERLY',
+GROUP BY,ORDER BY,20, C, </td>
+<td></td>
+<td>75</td>
+<td>testCases.ChatBot@7a8c8dcf</td></tr>
+<tr>
+<td title='testCases.ChatBot.questionsValidation()'><b>questionsValidation</b><br>Test class: testCases.ChatBot<br>Parameters: List Physician specialties and corresponding active patient counts., 46, Pass, SELECT 
+    "PHYN_ALEXION_SPCL", 
+    SUM("ACTV_PAT_CNT"),
+    "CUSTOMER_MARKET_INSIGHTS"."DP_HCP",
+    "TM_BCKT_TYP" , 'QUARTERLY'  ,
+     "TM_BCKT_ID" LIKE TO_CHAR(DATEADD(QUARTER, -1, DATE_TRUNC('QUARTER', CURRENT_DATE)), 'YYYYMMDD'),
+    AND REGEXP_LIKE("TERR_ID", '.*(US0Z|US1N).*'),
+GROUP BY 
+    "PHYN_ALEXION_SPCL"
+, C, </td>
+<td></td>
+<td>74</td>
+<td>testCases.ChatBot@7a8c8dcf</td></tr>
+<tr>
+<td title='testCases.ChatBot.questionsValidation()'><b>questionsValidation</b><br>Test class: testCases.ChatBot<br>Parameters: Which Physician specialties are increasing in Ultomiris prescriptions?, 44, Pass, SELECT 
+    "PHYN_ALEXION_SPCL", 
+    SUM("NAIVE_NEW_STRT_ON_TRGT_DRUG_PAT_CNT"),
+    "CUSTOMER_MARKET_INSIGHTS"."DP_HCP" ,
+    "EVNT_SUB_CLSS_NM" , 'ULTOMIRIS'
+    AND "TM_BCKT_TYP" , 'QUARTERLY' 
+    AND REGEXP_LIKE("TERR_ID", '.*(US0Z|US1N).*') 
+GROUP BY 
+    "PHYN_ALEXION_SPCL" , C, </td>
+<td></td>
+<td>77</td>
+<td>testCases.ChatBot@7a8c8dcf</td></tr>
+<tr>
+<td title='testCases.ChatBot.questionsValidation()'><b>questionsValidation</b><br>Test class: testCases.ChatBot<br>Parameters: Which HCPs initiated the highest number of new GMG patients in the past 6 months?, 23, Pass, "PHYN_NM","NAIVE_NEW_STRT_PAT_CNT", 
+"CUSTOMER_MARKET_INSIGHTS"."DP_HCP",    "INDC_NM",'GMG',"TM_BCKT_TYP",'MONTHLY',
+"TM_BCKT_ID", -5,GROUP BY,ORDER BY
+, C, </td>
+<td></td>
+<td>79</td>
+<td>testCases.ChatBot@7a8c8dcf</td></tr>
+<tr>
+<td title='testCases.ChatBot.questionsValidation()'><b>questionsValidation</b><br>Test class: testCases.ChatBot<br>Parameters: Which specialties prescribe both NMOSD and GMG treatments?, 47, Pass, "PHYN_ALEXION_SPCL","CUSTOMER_MARKET_INSIGHTS"."DP_HCP","INDC_NM",NMOSD, GMG,"TM_BCKT_TYP",'QUARTERLY', "TM_BCKT_ID",-1,REGEXP_LIKE,GROUP BY , C, </td>
+<td></td>
+<td>80</td>
+<td>testCases.ChatBot@7a8c8dcf</td></tr>
+<tr>
+<td title='testCases.ChatBot.questionsValidation()'><b>questionsValidation</b><br>Test class: testCases.ChatBot<br>Parameters: Rank drug classes by number of active patients., 4, Pass, EVNT_CLSS_NM,"PATIENT_MARKET_INSIGHTS"."DP_PATIENT",PAT_ID,ACTV_STAT_IND_FLAG,TM_BCKT_TYP,QUARTERLY,TM_BCKT_ID, C, </td>
+<td></td>
+<td>57</td>
+<td>testCases.ChatBot@7a8c8dcf</td></tr>
+<tr>
+<td title='testCases.ChatBot.questionsValidation()'><b>questionsValidation</b><br>Test class: testCases.ChatBot<br>Parameters: How many new HCPs prescribed Ultomiris for the first time in 2024?, 21, Pass, "PMY_PHYN_ALEXION_ID", 
+"PHYN_NM","CUSTOMER_MARKET_INSIGHTS"."DP_HCP","EVNT_SUB_CLSS_NM" , 'ULTOMIRIS',
+"TM_BCKT_TYP" , 'YEARLY',
+"TM_BCKT_ID" , '2024',
+"NAIVE_NEW_STRT_ON_TRGT_DRUG_PAT_CNT", "CUSTOMER_MARKET_INSIGHTS"."DP_HCP" ,"PMY_PHYN_ALEXION_ID",
+"EVNT_SUB_CLSS_NM" ,'ULTOMIRIS',
+ "TM_BCKT_TYP" , 'YEARLY',
+"TM_BCKT_ID" , '2024',
+GROUP BY,, C, </td>
+<td></td>
+<td>75</td>
+<td>testCases.ChatBot@7a8c8dcf</td></tr>
+<tr>
+<td title='testCases.ChatBot.questionsValidation()'><b>questionsValidation</b><br>Test class: testCases.ChatBot<br>Parameters: Which regions have the highest prescribing HCPs for Ultomiris?, 24, Pass, , C, </td>
+<td></td>
+<td>74</td>
+<td>testCases.ChatBot@7a8c8dcf</td></tr>
+<tr>
+<td title='testCases.ChatBot.questionsValidation()'><b>questionsValidation</b><br>Test class: testCases.ChatBot<br>Parameters: Which specialties are dominant among new HCP initiators in Q4 2024?, 29, Pass, "PHYN_ALEXION_SPCL" , 
+COUNT(DISTINCT "PMY_PHYN_ALEXION_ID"),
+"CUSTOMER_MARKET_INSIGHTS"."DP_HCP",
+"TM_BCKT_TYP"  'QUARTERLY',
+"TM_BCKT_ID" '20241001', "NAIVE_NEW_STRT_ON_TRGT_DRUG_PAT_CNT" > 0,
+GROUP BY,
+ORDER BY 
+, C, </td>
+<td></td>
+<td>73</td>
+<td>testCases.ChatBot@7a8c8dcf</td></tr>
+<tr>
+<td title='testCases.ChatBot.questionsValidation()'><b>questionsValidation</b><br>Test class: testCases.ChatBot<br>Parameters: How many patients switched from branded therapies to generics in GMG?, 31, Pass, , C, </td>
+<td></td>
+<td>36</td>
+<td>testCases.ChatBot@7a8c8dcf</td></tr>
+<tr>
+<td title='testCases.ChatBot.questionsValidation()'><b>questionsValidation</b><br>Test class: testCases.ChatBot<br>Parameters: List discontinued patient count by product name., 55, Pass, EVNT_SUB_CLSS_NM,"PATIENT_MARKET_INSIGHTS"."DP_PATIENT",PAT_ID,DCONN_IND_FLAG,TM_BCKT_TYP,QUARTERLY, C, </td>
+<td></td>
+<td>78</td>
+<td>testCases.ChatBot@7a8c8dcf</td></tr>
+<tr>
+<td title='testCases.ChatBot.questionsValidation()'><b>questionsValidation</b><br>Test class: testCases.ChatBot<br>Parameters: Compare the average patient age between GMG and NMOSD., 10, Pass, INDC_NM, AVG, PAT_AGE_NUM, "PATIENT_MARKET_INSIGHTS"."DP_PATIENT", TM_BCKT_TYP, QUARTERLY, GMG, NMOSD, C, </td>
+<td></td>
+<td>55</td>
+<td>testCases.ChatBot@7a8c8dcf</td></tr>
+<tr>
+<td title='testCases.ChatBot.questionsValidation()'><b>questionsValidation</b><br>Test class: testCases.ChatBot<br>Parameters: What is the number of GMG patients who restarted therapy in Q4 2024?, 35, Pass, COUNT(DISTINCT "PAT_ID") ,
+    "TM_BCKT_ID" ,    "PATIENT_MARKET_INSIGHTS"."DP_PATIENT",
+"RESTRT_IND_FLAG" , 1,
+"INDC_NM" ,'GMG',
+"TM_BCKT_TYP", 'QUARTERLY', '20241001', C, </td>
+<td></td>
+<td>59</td>
+<td>testCases.ChatBot@7a8c8dcf</td></tr>
+<tr>
+<td title='testCases.ChatBot.questionsValidation()'><b>questionsValidation</b><br>Test class: testCases.ChatBot<br>Parameters: What is the prescribing volume by HCP specialty in 2024?, 39, Pass, "PHYN_ALEXION_SPCL","CUSTOMER_MARKET_INSIGHTS"."DP_HCP","TM_BCKT_TYP",'YEARLY'"TM_BCKT_ID",'2024',REGEXP_LIKE, "PHYN_ALEXION_SPCL", C, </td>
+<td></td>
+<td>68</td>
+<td>testCases.ChatBot@7a8c8dcf</td></tr>
+<tr>
+<td title='testCases.ChatBot.questionsValidation()'><b>questionsValidation</b><br>Test class: testCases.ChatBot<br>Parameters: What is the monthly script count by drug class?, 1, Pass, EVNT_CLSS_NM,"PATIENT_MARKET_INSIGHTS"."DP_PATIENT",EVNT_SUB_CLSS_NM,TM_BCKT_TYP,MONTHLY, C, </td>
+<td></td>
+<td>24</td>
+<td>testCases.ChatBot@7a8c8dcf</td></tr>
+<tr>
+<td title='testCases.ChatBot.questionsValidation()'><b>questionsValidation</b><br>Test class: testCases.ChatBot<br>Parameters: Which has more new HCP prescribers: GMG or NMOSD?, 16, Pass, INDC_NM, COUNT(DISTINCT "PMY_PHYN_ALEXION_ID"), "CUSTOMER_MARKET_INSIGHTS"."DP_HCP", TM_BCKT_TYP, QUARTERLY, GMG, NMOSD, C, </td>
+<td></td>
+<td>87</td>
+<td>testCases.ChatBot@7a8c8dcf</td></tr>
+<tr>
+<td title='testCases.ChatBot.questionsValidation()'><b>questionsValidation</b><br>Test class: testCases.ChatBot<br>Parameters: Show switch patients from SOLIRIS to ULTOMIRIS in 2023 vs 2024., 36, Pass, , C, </td>
+<td></td>
+<td>61</td>
+<td>testCases.ChatBot@7a8c8dcf</td></tr>
+<tr>
+<td title='testCases.ChatBot.questionsValidation()'><b>questionsValidation</b><br>Test class: testCases.ChatBot<br>Parameters: Which drug class shows highest naive patient count?, 5, Pass, EVNT_CLSS_NM,"PATIENT_MARKET_INSIGHTS"."DP_PATIENT",PAT_ID, NAIVE_NEW_PAT_STRT_ON_DCLS_IND_FLAG ,TM_BCKT_TYP,QUARTERLY,TM_BCKT_ID, C, </td>
+<td></td>
+<td>54</td>
+<td>testCases.ChatBot@7a8c8dcf</td></tr>
+<tr>
+<td title='testCases.ChatBot.questionsValidation()'><b>questionsValidation</b><br>Test class: testCases.ChatBot<br>Parameters: Which HCP specialty initiated the most naive patients?, 41, Pass, SELECT 
+    "PHYN_ALEXION_SPCL" AS "HCP SPECIALTY",  
+    SUM("NAIVE_NEW_STRT_PAT_CNT"),
+    "CUSTOMER_MARKET_INSIGHTS"."DP_HCP",
+    "TM_BCKT_TYP" = 'QUARTERLY'
+    AND REGEXP_LIKE("TERR_ID", '.*(US0Z|US1N).*')
+GROUP BY 
+    "PHYN_ALEXION_SPCL"
+, C, </td>
+<td></td>
+<td>67</td>
+<td>testCases.ChatBot@7a8c8dcf</td></tr>
+<tr>
+<td title='testCases.ChatBot.questionsValidation()'><b>questionsValidation</b><br>Test class: testCases.ChatBot<br>Parameters: Rank drugs by number of newly treated patients., 56, Pass, EVNT_SUB_CLSS_NM,"CUSTOMER_MARKET_INSIGHTS"."DP_HCP",NAIVE_NEW_STRT_PAT_CNT,TM_BCKT_TYP,QUARTERLY,TERR_ID,REGEXP_LIKE, C, </td>
+<td></td>
+<td>75</td>
+<td>testCases.ChatBot@7a8c8dcf</td></tr>
+<tr>
+<td title='testCases.ChatBot.questionsValidation()'><b>questionsValidation</b><br>Test class: testCases.ChatBot<br>Parameters: Give the product wise active patient count for Q2 2025?, 51, Pass, EVNT_SUB_CLSS_NM, "PATIENT_MARKET_INSIGHTS"."DP_PATIENT", PAT_ID, TM_BCKT_TYP, QUARTERLY, TM_BCKT_ID, EVNT_TYP_NM, TREATMENT, C, </td>
+<td></td>
+<td>70</td>
+<td>testCases.ChatBot@7a8c8dcf</td></tr>
+<tr>
+<td title='testCases.ChatBot.questionsValidation()'><b>questionsValidation</b><br>Test class: testCases.ChatBot<br>Parameters: How many GMG vs NMOSD patients were active in the last 12 months?, 9, Pass, , C, </td>
+<td></td>
+<td>61</td>
+<td>testCases.ChatBot@7a8c8dcf</td></tr>
+</table><p>
+<table width='100%' border='1' class='invocation-skipped'>
+<tr><td colspan='4' align='center'><b>SKIPPED TESTS</b></td></tr>
+<tr><td><b>Test method</b></td>
+<td><b>Attribute(s)</b></td>
+<td width="30%"><b>Exception</b></td>
+<td width="10%"><b>Time (seconds)</b></td>
+<td><b>Instance</b></td>
+</tr>
+<tr>
+<td title='testCases.ChatBot.questionsValidation()'><b>questionsValidation</b><br>Test class: testCases.ChatBot<br>Parameters: How many new HCPs prescribed Ultomiris without any prior Soliris experience in the last 12 months?, 28, Pass, "PMY_PHYN_ALEXION_ID", 
+PHYN_NM",         SUM(h."NAIVE_NEW_STRT_ON_TRGT_DRUG_PAT_CNT") ,      "CUSTOMER_MARKET_INSIGHTS"."DP_HCP",
+"EVNT_SUB_CLSS_NM",'ULTOMIRIS',
+"TM_BCKT_TYP",'MONTHLY',
+"TM_BCKT_ID",
+-11,
+."NAIVE_NEW_STRT_ON_TRGT_DRUG_PAT_CNT" > 0,
+NOT EXISTS,
+ "CUSTOMER_MARKET_INSIGHTS"."DP_HCP",
+"PMY_PHYN_ALEXION_ID", "PMY_PHYN_ALEXION_ID",
+"EVNT_SUB_CLSS_NM",'SOLIRIS'
+
+, C, </td>
+<td><div><pre>org.testng.SkipException: Skipping question due to exception
+	at testCases.ChatBot.questionsValidation(ChatBot.java:137)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+... Removed 15 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace1630552550", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace1630552550'><pre>org.testng.SkipException: Skipping question due to exception
+	at testCases.ChatBot.questionsValidation(ChatBot.java:137)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:463)
+	at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:64)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+</pre></div></td>
+<td>95</td>
+<td>testCases.ChatBot@7a8c8dcf</td></tr>
+</table><p>
+</body>
+</html>
